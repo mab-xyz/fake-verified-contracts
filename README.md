@@ -75,7 +75,7 @@ coverage for both and contrast them with ordinary WETH9 and Uniswap V2 sources.
 
 ## Magnitude
 
-**The source-content scan is complete; classification is pending.** The November
+**The source-content scan and 20-file spot check are complete.** The November
 13, 2026 export contains 6,657,560 source records. The scan selected **4,224
 distinct data-heavy source files**, linked to **15,581 compilations** and
 **828,834 verification/deployment rows** across **149 chains**. Those rows
@@ -86,8 +86,8 @@ are empty in the file listing. See [counts](results/summary.json),
 [compressed deployment listing](results/source-dominated-deployments.csv.gz).
 
 “Mostly” means **more than 50% of non-comment, non-whitespace source characters
-are data digits**. Selected and unselected sources still
-require review. Earlier experimental bytecode-coverage counts measure a different
+are data digits**. Systematic classification of all selected files remains open.
+Earlier experimental bytecode-coverage counts measure a different
 property and are not used as the magnitude of source dominance.
 
 **The deployment count is not a count of fake verifications.** Three compilations
@@ -98,6 +98,17 @@ account for 781,067 rows. Their selected dependencies include RISC Zero's
 confirms these ordinary uses of hex literals. They illustrate how a data-heavy
 dependency can trigger the screen without making the submitted program an
 opaque bytecode wrapper.
+
+The [20-file source review](results/review-method.md) checked ten selected and
+ten unselected files against the live API; all hashes and measured scores
+matched the export. Among the ten selected files, two PeerCashChunk Yul sources
+emit literal runtime payloads. The other eight contain address lists/configuration,
+embedded child bytecode, application data, or cryptographic constants. The two
+wrappers carry text-like payloads and do not establish deceptive verification.
+None of the ten unselected examples showed a literal-runtime wrapper in the
+spot check. [Individual records](results/review.json) provide the evidence links
+and interpretations. This small sample does not establish population precision,
+recall, or malicious-use prevalence.
 
 This is not a prevalence estimate: compilations and deployments have different
 denominators, one compilation can appear on multiple chains, and source dominance
