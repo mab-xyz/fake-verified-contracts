@@ -13,6 +13,7 @@ python3 -m venv .venv
 .venv/bin/python -m pytest -q tests
 .venv/bin/python download.py data
 .venv/bin/python scan.py data results --memory 24GB --threads 8
+.venv/bin/python verify_results.py results
 ```
 
 The downloader retrieves seven tables from the public Sourcify v2 Parquet export
@@ -20,6 +21,10 @@ The downloader retrieves seven tables from the public Sourcify v2 Parquet export
 `byte-dumps.csv` (verified deployments), `candidates.csv` (compilations evaluated),
 and `summary.json` (counts). The corrected full survey is running; final counts
 and source spot checks are pending.
+
+`verify_results.py` checks counts against the CSVs, threshold decisions, and the
+known EIP-7002 mainnet positive. It is silent on success and exits nonzero on a
+failed assertion. It validates output consistency, not source interpretation.
 
 ## Method and limits
 
