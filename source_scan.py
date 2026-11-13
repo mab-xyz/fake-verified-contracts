@@ -76,7 +76,7 @@ def main() -> None:
         JOIN sourcify_matches m ON m.verified_contract_id = vc.id""")
     con.execute("""COPY (SELECT ccs.compilation_id, ccs.path, lower(hex(s.source_hash)) AS source_hash,
                         s.code_chars, s.data_chars, s.data_fraction
-                        FROM selected s JOIN compiled_contracts_sources ccs USING (source_hash))
+                        FROM selected s LEFT JOIN compiled_contracts_sources ccs USING (source_hash))
                    TO ? (HEADER, FORMAT csv)""", [str(args.out / "source-files.csv")])
     con.execute("COPY deployments TO ? (HEADER, FORMAT csv)", [str(args.out / "source-dominated-deployments.csv")])
     count = lambda name: con.sql(f"SELECT count(*) FROM {name}").fetchall()[0][0]

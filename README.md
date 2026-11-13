@@ -75,16 +75,29 @@ coverage for both and contrast them with ordinary WETH9 and Uniswap V2 sources.
 
 ## Magnitude
 
-**The population count is pending.** The source-content survey scans the November
-13, 2026 Sourcify v2 export, whose earlier inventory contains 6,657,560 source
-records and 5,978,674 compilations. It asks whether each source file consists
-mostly of literal hex or binary data, then links selected files to compilations
-and verified deployments. No recompilation or bytecode comparison is needed.
+**The source-content scan is complete; classification is pending.** The November
+13, 2026 export contains 6,657,560 source records. The scan selected **4,224
+distinct data-heavy source files**, linked to **15,581 compilations** and
+**828,834 verification/deployment rows** across **149 chains**. Those rows
+represent **828,729 distinct (chain, address) pairs**. Four selected source
+hashes have no compilation link in the export; their path and compilation fields
+are empty in the file listing. See [counts](results/summary.json),
+[selected files](results/source-files.csv), and the
+[compressed deployment listing](results/source-dominated-deployments.csv.gz).
 
 “Mostly” means **more than 50% of non-comment, non-whitespace source characters
-are data digits**. The survey is running; selected and unselected sources still
+are data digits**. Selected and unselected sources still
 require review. Earlier experimental bytecode-coverage counts measure a different
 property and are not used as the magnitude of source dominance.
+
+**The deployment count is not a count of fake verifications.** Three compilations
+named `Groth16ProofVerifier`, `FakeProofVerifier`, and `ProofVerifierRouter`
+account for 781,067 rows. Their selected dependencies include RISC Zero's
+`ControlID.sol` (two constants) and `Util.sol` (byte-order bit masks). A
+[live source check](https://sourcify.dev/server/v2/contract/11155420/0x5ca24e35f4189854965716317982951259166820?fields=all)
+confirms these ordinary uses of hex literals. They illustrate how a data-heavy
+dependency can trigger the screen without making the submitted program an
+opaque bytecode wrapper.
 
 This is not a prevalence estimate: compilations and deployments have different
 denominators, one compilation can appear on multiple chains, and source dominance
