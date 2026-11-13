@@ -53,8 +53,10 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("data", type=Path)
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--sources-only", action="store_true", help="omit the code table for the source-content survey")
     a = ap.parse_args()
-    todo = [o for t in TABLES for o in objects(t)]
+    tables = tuple(t for t in TABLES if not (a.sources_only and t == "code"))
+    todo = [o for t in tables for o in objects(t)]
     with ThreadPoolExecutor(a.workers) as ex:
         errors = [e for e in ex.map(lambda o: _safe(a.data, *o), todo) if e]
     for e in errors:

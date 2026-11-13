@@ -75,20 +75,19 @@ coverage for both and contrast them with ordinary WETH9 and Uniswap V2 sources.
 
 ## Magnitude
 
-**The final population count is pending.** An initial scan of the November 13,
-2026 Sourcify v2 export examined 5,978,674 compilations and 6,657,560 source
-records. It selected **901 deployment rows associated with 421 compilations
-across 32 chains**, using at least 90% runtime or creation literal coverage.
+**The population count is pending.** The source-content survey scans the November
+13, 2026 Sourcify v2 export, whose earlier inventory contains 6,657,560 source
+records and 5,978,674 compilations. It asks whether each source file consists
+mostly of literal hex or binary data, then links selected files to compilations
+and verified deployments. No recompilation or bytecode comparison is needed.
 
-Those numbers are **preliminary screening results**, not 901 confirmed deceptive
-contracts. The first filter could miss short literals repeated across bytecode,
-and threshold comparisons used rounded coverage. Both defects are corrected;
-the full survey is running again. Source review of selected and unselected
-examples is also pending. The earlier output remains outside the committed
-findings until that validation is complete.
+“Mostly” means **more than 50% of non-comment, non-whitespace source characters
+are data digits**. The survey is running; selected and unselected sources still
+require review. Earlier experimental bytecode-coverage counts measure a different
+property and are not used as the magnitude of source dominance.
 
 This is not a prevalence estimate: compilations and deployments have different
-denominators, one compilation can appear on multiple chains, and literal coverage
+denominators, one compilation can appear on multiple chains, and source dominance
 does not measure intent or source usefulness. The export also predates our
 EIP-4788 submission. The mechanism is demonstrated; its reviewed population
 size and false-positive rate remain to be established. No estimate of financial
@@ -106,10 +105,10 @@ The following are proposals, not claims about features already implemented:
    dominated by literal bytecode, with the evidence and method behind it.
    Consumers can use that signal when deciding whether source is reviewable.
    Preserve the underlying match result and archived files.
-3. **Review rather than blanket-reject.** Use coverage and `verbatim` as triage
+3. **Review rather than blanket-reject.** Use source dominance and `verbatim` as triage
    signals. Embedded child-contract code, constants, and legitimate assembly
    require context. A hard ban on `verbatim` alone misses other encodings and
-   penalizes valid uses; a 90% cutoff is not a proof of abuse.
+   penalizes valid uses; a character-fraction cutoff is not a proof of abuse.
 4. **Make real builds available.** Support reproducible assembly-language
    verification, including geas, with source files, toolchain versions, build
    settings, and provenance. Related: [Sourcify geas support](https://github.com/argotorg/sourcify/issues/3066).
@@ -125,47 +124,41 @@ review rather than treating one heuristic as a security boundary.
 
 ## Reproduce the survey
 
-The detector is one instrument for measuring the problem. It flags a deployment
-when literal hex covers at least 90% of its compilation's runtime or creation
-bytecode; each selected source still needs interpretation.
+The detector is one instrument for measuring the problem. A deployment is listed
+if any source file associated with its compilation is dominated by data digits.
+This means a selected dependency can flag a deployment whose main source is
+ordinary code; the output identifies the file and requires interpretation.
 
 ```sh
 python3 -m venv .venv
-.venv/bin/pip install duckdb pytest
+.venv/bin/pip install duckdb numpy pytest
 .venv/bin/python -m pytest -q tests
-.venv/bin/python download.py data
-.venv/bin/python scan.py data results --memory 24GB --threads 8
-.venv/bin/python verify_results.py results
+.venv/bin/python download.py data --sources-only
+.venv/bin/python source_scan.py data results --threshold 0.5 --memory 8GB
 ```
 
-The downloader retrieves seven tables from the public Sourcify v2 Parquet export
-(approximately 107 GiB for the November 13, 2026 snapshot). Outputs are
-`byte-dumps.csv` (verified deployments), `candidates.csv` (compilations evaluated),
-and `summary.json` (counts). The corrected full survey is running; final counts
-and source spot checks are pending.
-
-`verify_results.py` checks counts against the CSVs, threshold decisions, and the
-known EIP-7002 mainnet positive. It is silent on success and exits nonzero on a
-failed assertion. It validates output consistency, not source interpretation.
+The downloader retrieves six tables from the public Sourcify v2 Parquet export
+with `--sources-only`, omitting the `code` table. The source survey does not
+read bytecode. Outputs are `source-files.csv` (selected files
+with their fractions and compilation identifiers), `source-dominated-deployments.csv`
+(associated verified deployments), and `summary.json` (counts).
 
 ## Method and limits
 
-Hex strings and numeric hex literals of at least four bytes are extracted from
-all sources associated with each compilation. Coverage is the fraction of code
-bytes covered by their byte-aligned occurrences. Repeated occurrences count;
-overlapping occurrences count only once. The comparison uses full precision.
+For each source, strip `//`, `/* ... */` and `#` comments while preserving quoted
+strings. Exclude whitespace from the denominator. Count data digits in `hex"..."`,
+`hex'...'`, `0x...`, `0b...`, and quoted strings made entirely of hex digits,
+whitespace or underscores. A literal must contain at least eight digits;
+underscores and whitespace do not contribute to its digit count. Divide the
+total data digits by the source-character denominator and compare at full
+precision. Empty/comment-only files are not selected; exactly 50% is not selected.
 
-The candidate filter retains compilations with hex literals or `verbatim`
-references. Literal length is not an upper bound on coverage: a four-byte literal
-can cover hundreds of repeated bytes. Coverage is evaluated in batches.
+Ordinary constants, test vectors, embedded child-contract bytecode and unrelated
+hex strings can trigger the measure. Base64, arithmetic encodings and shorter
+literals can evade it. The lexical comment rules are a heuristic across source
+languages, not a full parser. Dominance does not establish that data is executable
+bytecode or that it matches the deployment.
 
-`work-v2/` caches intermediate tables and separates corrected scans from older
-results. Reuse an output directory only with the same input snapshot and detector
-version; use a fresh directory when either changes.
-
-The detector does not recognize bytecode encoded as base64, arithmetic, or other
-computed expressions. Four-byte minimum chunks miss shorter literals. Comments
-and strings unrelated to code can contribute coverage, and ordinary sources may
-embed complete creation bytecode for other contracts. These cases require source
-review before interpreting a selection as an uninformative byte dump. Coverage
-alone does not show that the verified source explains contract behavior.
+`source-work-v1/` caches scores. Use a fresh output directory if the snapshot or
+detector changes. The older `scan.py` and `verify_results.py` remain available
+for the separate bytecode-coverage experiment; they are not the source survey.
