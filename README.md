@@ -186,3 +186,30 @@ bytecode or that it matches the deployment.
 `source-work-v1/` caches scores. Use a fresh output directory if the snapshot or
 detector changes. The older `scan.py` and `verify_results.py` remain available
 for the separate bytecode-coverage experiment; they are not the source survey.
+
+## Full source analysis on pellow
+
+The detached `fvc-full-analysis` systemd user service analyzes all 4,224 selected
+source hashes using the original export, then checks available representative
+live Sourcify sources. It runs entirely on pellow; the operator's workstation
+can disconnect. The server has user lingering enabled.
+
+```sh
+.venv/bin/python full_analysis.py data source-out-v2 full-analysis-out --verify-live
+```
+
+The job saves source text and one checkpoint record per hash. Lexical categories
+distinguish `verbatim` wrappers, embedded deployment data, addresses, numeric
+constants, and unresolved literal data. These are automated hypotheses; they
+do not replace semantic review or establish maliciousness. Live lookups are
+cached per deployment, paced at one second between requests, and retried up to
+three times. Failures, changed live sources and missing deployment associations
+are reported separately.
+
+Server artifacts are under `~/fake-verified-contracts-data/full-analysis-20261113/`:
+`out/progress.json`, `out/records/`, `out/sources.csv`, `out/summary.json`,
+`run.log`, `run.err`, `exit-status` and `notification.log`. The CSV and summary
+are final outputs; per-source records and progress are available while it runs.
+The server launcher attempts an operator notification on success or failure.
+The manifest records code and survey-summary hashes; restarting the same command
+resumes checkpoints, while changed code or inputs require a fresh output directory.
