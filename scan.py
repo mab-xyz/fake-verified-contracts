@@ -4,15 +4,15 @@
 Usage: scan.py DATA_DIR OUT_DIR [--threshold 0.9]
 
 DATA_DIR holds the Parquet export (`download.py`), OUT_DIR receives:
-  work/*.parquet       intermediate tables (resumable: a step is skipped when its file exists)
+  work-v2/*.parquet    intermediate tables (resumable: a step is skipped when its file exists)
   byte-dumps.csv       one row per verified deployment whose runtime or creation coverage >= threshold
   candidates.csv       every compilation that reached the coverage step, with both coverages
   summary.json         counts
 
 Pipeline:
-  1. per source: has `verbatim_*`, bytes of literal hex (cheap upper bound)
-  2. per compilation: literal bytes vs code length; keep when verbatim or literal bytes >= 50 % of
-     the runtime or creation code (a necessary condition for coverage >= 50 %)
+  1. per source: has `verbatim_*`, bytes of literal hex
+  2. per compilation: keep sources containing literal bytes or verbatim;
+     a short literal can cover arbitrarily many repeated bytecode occurrences
   3. exact coverage (fvc.coverage) for the kept compilations
   4. join deployments and matches
 """
@@ -45,12 +45,17 @@ def main() -> int:
     ap.add_argument("data", type=Path)
     ap.add_argument("out", type=Path)
     ap.add_argument("--threshold", type=float, default=0.9)
+    ap.add_argument("--memory", default="24GB", help="DuckDB memory_limit")
+    ap.add_argument("--threads", type=int, default=8)
     a = ap.parse_args()
     v2 = a.data / "v2"
-    work = a.out / "work"
+    work = a.out / "work-v2"
     work.mkdir(parents=True, exist_ok=True)
     con = duckdb.connect(str(work / "scan.duckdb"))
     con.sql("SET preserve_insertion_order=false")
+    con.sql(f"SET memory_limit='{a.memory}'")
+    con.sql(f"SET threads={a.threads}")
+    con.sql(f"SET temp_directory='{work / 'spill'}'")
     t = {n: f"read_parquet('{v2}/{n}/*.parquet')" for n in
          ("sources", "compiled_contracts_sources", "compiled_contracts", "verified_contracts",
           "sourcify_matches", "contract_deployments", "code")}
@@ -77,9 +82,7 @@ def main() -> int:
         LEFT JOIN codelen c ON c.code_hash = cc.creation_code_hash""")
     step(con, work / "cand.parquet", """
         SELECT * FROM comp
-        WHERE has_verbatim
-           OR (runtime_len > 0 AND lit_bytes >= 0.5 * runtime_len)
-           OR (creation_len > 0 AND lit_bytes >= 0.5 * creation_len)""")
+        WHERE has_verbatim OR lit_bytes > 0""")
     step(con, work / "cand_src.parquet", f"""
         SELECT ccs.compilation_id, ccs.path, s.content
         FROM {t['compiled_contracts_sources']} ccs JOIN {t['sources']} s USING (source_hash)
@@ -90,20 +93,23 @@ def main() -> int:
 
     cov_path = work / "cov.parquet"
     if not cov_path.exists():
-        code = {bytes(h): bytes(c) for h, c in con.sql("SELECT code_hash, code FROM cand_code").fetchall() if c}
-        chunks: dict[str, list[str]] = {}
-        for cid, content in con.sql("SELECT compilation_id, content FROM cand_src").fetchall():
-            chunks.setdefault(cid, []).extend(fvc.literals(content or ""))
-        rows = []
-        for cid, rh, ch in con.sql("SELECT compilation_id, runtime_code_hash, creation_code_hash FROM cand").fetchall():
-            ck = chunks.get(cid, [])
-            rc, cc_ = code.get(bytes(rh)) if rh else None, code.get(bytes(ch)) if ch else None
-            rows.append((cid, fvc.coverage(rc.hex(), ck) if rc else None, fvc.coverage(cc_.hex(), ck) if cc_ else None))
+        cursor = con.execute("""
+            SELECT cand.compilation_id, s.contents, r.code, c.code
+            FROM cand
+            JOIN (SELECT compilation_id, list(content) AS contents FROM cand_src GROUP BY 1) s
+              USING (compilation_id)
+            LEFT JOIN cand_code r ON r.code_hash = cand.runtime_code_hash
+            LEFT JOIN cand_code c ON c.code_hash = cand.creation_code_hash
+        """)
         tmp_csv = work / "cov.csv"
         with tmp_csv.open("w", newline="") as f:
             w = csv.writer(f)
             w.writerow(("compilation_id", "runtime_cov", "creation_cov"))
-            w.writerows(rows)
+            while batch := cursor.fetchmany(32):
+                for cid, contents, runtime, creation in batch:
+                    chunks = [chunk for content in contents for chunk in fvc.literals(content or "")]
+                    w.writerow((cid, fvc.coverage(runtime.hex(), chunks) if runtime else None,
+                                fvc.coverage(creation.hex(), chunks) if creation else None))
         step(con, cov_path, f"""SELECT * FROM read_csv('{tmp_csv}', header=true,
             columns={{'compilation_id': 'VARCHAR', 'runtime_cov': 'DOUBLE', 'creation_cov': 'DOUBLE'}})""")
     else:
@@ -111,7 +117,7 @@ def main() -> int:
 
     con.sql(f"""CREATE OR REPLACE VIEW candidates AS
         SELECT cand.compilation_id, language, compiler, version, name, has_verbatim, lit_bytes,
-               runtime_len, creation_len, round(runtime_cov, 4) AS runtime_cov, round(creation_cov, 4) AS creation_cov
+               runtime_len, creation_len, runtime_cov, creation_cov
         FROM cand JOIN cov USING (compilation_id)""")
     con.sql(f"""CREATE OR REPLACE VIEW dumps AS
         SELECT d.chain_id, '0x' || lower(hex(d.address)) AS address, c.*,

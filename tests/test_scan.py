@@ -58,3 +58,37 @@ def test_scan_end_to_end(tmp_path: Path):
     assert float(dumps[0]["runtime_cov"]) > 0.98
     s = json.loads((tmp_path / "out" / "summary.json").read_text())
     assert s["compilations"] == 2 and s["dump_deployments"] == 1 and s["dump_deployments_with_verbatim"] == 1
+
+
+def test_repeated_literal_is_not_filtered_out(tmp_path: Path):
+    build_export(tmp_path / "data" / "v2")
+    con = duckdb.connect()
+    v2 = tmp_path / "data" / "v2"
+    # Independent reference: one four-byte literal covers all 400 repeated bytes.
+    con.sql(f"CREATE TABLE s AS SELECT * FROM read_parquet('{v2}/sources/*.parquet')")
+    con.sql("UPDATE s SET content = 'hex\"aabbccdd\"'")
+    con.sql(f"COPY s TO '{v2}/sources/sources_0_1.parquet' (FORMAT parquet)")
+    con.sql(f"CREATE TABLE c AS SELECT * FROM read_parquet('{v2}/code/*.parquet')")
+    con.execute("UPDATE c SET code = ?", [bytes.fromhex("aabbccdd" * 100)])
+    con.sql(f"COPY c TO '{v2}/code/code_0_1.parquet' (FORMAT parquet)")
+    subprocess.run([sys.executable, str(ROOT / "scan.py"), str(tmp_path / "data"), str(tmp_path / "out")], check=True)
+    summary = json.loads((tmp_path / "out" / "summary.json").read_text())
+    assert summary["dump_deployments"] == 2
+
+
+def test_threshold_uses_unrounded_coverage(tmp_path: Path):
+    build_export(tmp_path / "data" / "v2")
+    v2 = tmp_path / "data" / "v2"
+    con = duckdb.connect()
+    con.sql(f"CREATE TABLE s AS SELECT * FROM read_parquet('{v2}/sources/*.parquet')")
+    con.sql("UPDATE s SET content = 'hex\"aabbccdd\"'")
+    con.sql(f"COPY s TO '{v2}/sources/sources_0_1.parquet' (FORMAT parquet)")
+    con.sql(f"CREATE TABLE c AS SELECT * FROM read_parquet('{v2}/code/*.parquet')")
+    con.execute("UPDATE c SET code = ?", [bytes.fromhex("aabbccdd" * 5000 + "ff")])
+    con.sql(f"COPY c TO '{v2}/code/code_0_1.parquet' (FORMAT parquet)")
+    exact = 20000 / 20001
+    assert round(exact, 4) > exact
+    subprocess.run([sys.executable, str(ROOT / "scan.py"), str(tmp_path / "data"),
+                    str(tmp_path / "out"), "--threshold", str(exact + 0.000001)], check=True)
+    summary = json.loads((tmp_path / "out" / "summary.json").read_text())
+    assert summary["dump_deployments"] == 0
