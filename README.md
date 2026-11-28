@@ -51,10 +51,9 @@ Submitting a wrapper does not change deployed code or confer control of a
 contract. These findings establish a transparency and interpretation problem;
 they do not establish malicious intent, stolen funds, or an on-chain exploit.
 
-## Evidence
+## Examples
 
-Two Ethereum mainnet examples were checked against the live Sourcify API on
-November 13, 2026:
+Two examples demonstrate the mechanism on legitimate system contracts.
 
 - **EIP-7002 withdrawal requests**, `0x00000961Ef480Eb55e80D19ad83579A64c007002`:
   a Yul `WithdrawalRequestPredeploy` compiled with solc 0.8.30. The API reports
@@ -69,67 +68,41 @@ November 13, 2026:
   [API record](https://sourcify.dev/server/v2/contract/1/0x000F3df6D732807Ef1319fB7B8bB8522d0Beac02?fields=all)
   and [complete wrapper/bytecode fixture](tests/fixtures/eip4788.json).
 
-These examples demonstrate the mechanism on legitimate system contracts. They
-do not demonstrate deception by their authors. The tests reproduce high literal
-coverage for both and contrast them with ordinary WETH9 and Uniswap V2 sources.
+## Malicious examples
+
+**We have not confirmed malicious fake-source or byte-dump verification abuse
+in the wild.** The examples above demonstrate the mechanism on legitimate
+contracts. Exploitation for malicious purposes remains unproven in this
+investigation; this is not proof that it has never occurred.
 
 ## Magnitude
 
-**The source-content scan and 20-file spot check are complete.** The November
-13, 2026 export contains 6,657,560 source records. The scan selected **4,224
-distinct data-heavy source files**, linked to **15,581 compilations** and
-**828,834 verification/deployment rows** across **149 chains**. Those rows
-represent **828,729 distinct (chain, address) pairs**. Four selected source
-hashes have no compilation link in the export; their path and compilation fields
-are empty in the file listing. See [counts](results/summary.json),
-[selected files](results/source-files.csv), and the
-[compressed deployment listing](results/source-dominated-deployments.csv.gz).
+The survey uses the November 13, 2026 Sourcify v2 export, containing 6,657,560
+source records. The [source-content scanner](source_scan.py) selects files where
+hexadecimal or binary data digits occupy **more than 50% of non-comment,
+non-whitespace source characters**. A verified deployment enters the candidate
+pool if any source file associated with its compilation qualifies, including
+dependencies. This does not establish that the literal data is executable code.
 
-“Mostly” means **more than 50% of non-comment, non-whitespace source characters
-are data digits**. Automated classification of all selected files is complete;
-semantic interpretation is being developed through family case studies.
-Earlier experimental bytecode-coverage counts measure a different
-property and are not used as the magnitude of source dominance.
+On **Ethereum mainnet (chain 1)**, this produces **4,721 distinct contract
+addresses**, represented by 4,724 verification/deployment rows and 2,555
+compilations. The [selected-file listing](results/source-files.csv) identifies
+which files triggered the screen; the [deployment listing](results/source-dominated-deployments.csv.gz)
+covers all surveyed chains and can be filtered to `chain_id = 1`.
 
-**The deployment count is not a count of fake verifications.** Three compilations
-named `Groth16ProofVerifier`, `FakeProofVerifier`, and `ProofVerifierRouter`
-account for 781,067 rows. Their selected dependencies include RISC Zero's
-`ControlID.sol` (two constants) and `Util.sol` (byte-order bit masks). A
-[live source check](https://sourcify.dev/server/v2/contract/11155420/0x5ca24e35f4189854965716317982951259166820?fields=all)
-confirms these ordinary uses of hex literals. They illustrate how a data-heavy
-dependency can trigger the screen without making the submitted program an
-opaque bytecode wrapper.
+Automated analysis flags **39 literal-runtime wrapper source hashes at 39
+mainnet addresses** within that pool. Of these, **31 belong to WorstLLM**,
+illustrating why components must be grouped into families rather than counted
+as independent cases. Other selected sources contain address lists, constants,
+embedded child-contract bytecode, or application data. Neither the 4,721-address
+pool nor the 39 wrapper flags is a count of malicious contracts or observed
+exploitation. See the [mainnet investigation](research/mainnet-search.md) for
+the evidence checks and limitations.
 
-The [20-file source review](results/review-method.md) checked ten selected and
-ten unselected files against the live API; all hashes and measured scores
-matched the export. Among the ten selected files, two PeerCashChunk Yul sources
-emit literal runtime payloads. The other eight contain address lists/configuration,
-embedded child bytecode, application data, or cryptographic constants. The two
-wrappers carry text-like payloads and do not establish deceptive verification.
-None of the ten unselected examples showed a literal-runtime wrapper in the
-spot check. [Individual records](results/review.json) provide the evidence links
-and interpretations. This small sample does not establish population precision,
-recall, or malicious-use prevalence.
-
-## Families and actual use
-
-**Current investigation: [malicious contracts on Ethereum mainnet](research/mainnet-search.md).**
-No case is promoted as malicious merely because its verified source is opaque.
-Reported attacker addresses, actual transaction behavior and verification
-provenance take priority over hex-dominance rankings. WorstLLM is not a confirmed
-on-chain LLM or malicious application; PeerCashChunk is a data-storage example.
-
-The first corroborated case is
-**[NetworkController](families/networkcontroller.md)** on Ethereum mainnet:
-independent phishing reports identify the exact address, and chain receipts
-confirm reported ETH transfers. Its source is readable Solidity. It demonstrates
-malicious use of a verified contract; it does not establish byte-dump verification
-abuse or that a verification badge was used in the reported incidents.
-The broader lookup found 257 verified addresses present in abuse lists, with
-256 others still requiring investigation.
+## Families
 
 [Family case studies](families/README.md) group related wrappers before counting
-independent cases:
+independent cases. These two families account for 124 of the 163 automated wrapper flags.
 
 - **[WorstLLM](families/worstllm.md):** 34 source hashes and 64 detected deployments
   across mainnet and Hoodi. Its Hoodi engine has five successful calls and one
@@ -140,39 +113,16 @@ independent cases:
   live code at a pinned block. This is on-chain data storage; real user activity
   is not established.
 
-These two families account for 124 of the 163 automated wrapper flags. The top
-ten by source opacity are all WorstLLM parts, not ten independent applications.
-The next family, PeerCashChunk, illustrates why literal-runtime wrappers must be
-interpreted in context before calling them fake source verification.
-
-This is not a prevalence estimate: compilations and deployments have different
-denominators, one compilation can appear on multiple chains, and source dominance
-does not measure intent or source usefulness. The export also predates our
-EIP-4788 submission. The mechanism is demonstrated; its reviewed population
-size and false-positive rate remain to be established. No estimate of financial
-loss or malicious use is available from this survey.
 
 ## Mitigation
 
-The following are proposals, not claims about features already implemented:
+The following are proposals:
 
-1. **Expose what was established.** Keep runtime/creation match status and
-   source-fingerprint status visible in UI and API responses. Describe a match
-   as reproduction of bytecode; avoid implying an audit, safety, or original
-   source provenance when those were not established.
-2. **Identify opaque representations.** Add a separate annotation for sources
+- **Identify opaque representations.** Add a separate annotation for sources
    dominated by literal bytecode, with the evidence and method behind it.
    Consumers can use that signal when deciding whether source is reviewable.
    Preserve the underlying match result and archived files.
-3. **Review rather than blanket-reject.** Use source dominance and `verbatim` as triage
-   signals. Embedded child-contract code, constants, and legitimate assembly
-   require context. A hard ban on `verbatim` alone misses other encodings and
-   penalizes valid uses; a character-fraction cutoff is not a proof of abuse.
-4. **Make real builds available.** Support reproducible assembly-language
-   verification, including geas, with source files, toolchain versions, build
-   settings, and provenance. Related: [Sourcify geas support](https://github.com/argotorg/sourcify/issues/3066).
-   This improves the evidence available without guaranteeing readability or safety.
-5. **Fix downstream assumptions.** Wallets, explorers, analysis tools, and agents
+- **Fix downstream assumptions.** Wallets, explorers, analysis tools, and agents
    should assess the available source and match type before treating a contract
    as transparent or suitable for source-level analysis. Track coverage gaps
    explicitly when behavior remains inside opaque bytes.
@@ -180,78 +130,3 @@ The following are proposals, not claims about features already implemented:
 Encoding the same bytes differently can evade a literal detector. Durable
 mitigation combines precise verification claims, better provenance, and source
 review rather than treating one heuristic as a security boundary.
-
-## Reproduce the survey
-
-The detector is one instrument for measuring the problem. A deployment is listed
-if any source file associated with its compilation is dominated by data digits.
-This means a selected dependency can flag a deployment whose main source is
-ordinary code; the output identifies the file and requires interpretation.
-
-```sh
-python3 -m venv .venv
-.venv/bin/pip install duckdb numpy pytest
-.venv/bin/python -m pytest -q tests
-.venv/bin/python download.py data --sources-only
-.venv/bin/python source_scan.py data results --threshold 0.5 --memory 8GB
-```
-
-The downloader retrieves six tables from the public Sourcify v2 Parquet export
-with `--sources-only`, omitting the `code` table. The source survey does not
-read bytecode. Outputs are `source-files.csv` (selected files
-with their fractions and compilation identifiers), `source-dominated-deployments.csv`
-(associated verified deployments), and `summary.json` (counts).
-
-## Method and limits
-
-For each source, strip `//`, `/* ... */` and `#` comments while preserving quoted
-strings. Exclude whitespace from the denominator. Count data digits in `hex"..."`,
-`hex'...'`, `0x...`, `0b...`, and quoted strings made entirely of hex digits,
-whitespace or underscores. A literal must contain at least eight digits;
-underscores and whitespace do not contribute to its digit count. Divide the
-total data digits by the source-character denominator and compare at full
-precision. Empty/comment-only files are not selected; exactly 50% is not selected.
-
-Ordinary constants, test vectors, embedded child-contract bytecode and unrelated
-hex strings can trigger the measure. Base64, arithmetic encodings and shorter
-literals can evade it. The lexical comment rules are a heuristic across source
-languages, not a full parser. Dominance does not establish that data is executable
-bytecode or that it matches the deployment.
-
-`source-work-v1/` caches scores. Use a fresh output directory if the snapshot or
-detector changes. The older `scan.py` and `verify_results.py` remain available
-for the separate bytecode-coverage experiment; they are not the source survey.
-
-## Full source analysis on pellow
-
-The full analysis completed successfully on November 13, 2026 at 17:51 CET.
-All 4,224 selected sources were classified: 163 literal-runtime wrapper candidates,
-216 embedded-deployment data, 1,574 address data, 932 numeric-constant data, and
-1,339 unresolved or unclear-purpose data. Live checks matched 4,174 source hashes;
-47 lacked verified-deployment links and three lookups failed. See the
-[full summary](results/full-analysis/summary.json) and
-[per-source records](results/full-analysis/sources.csv).
-
-The detached `fvc-full-analysis` server job uses the original export and checks
-available representative live Sourcify sources. It runs entirely on pellow;
-the operator's workstation can disconnect. The server has user lingering enabled.
-
-```sh
-.venv/bin/python full_analysis.py data source-out-v2 full-analysis-out --verify-live
-```
-
-The job saves source text and one checkpoint record per hash. Lexical categories
-distinguish `verbatim` wrappers, embedded deployment data, addresses, numeric
-constants, and unresolved literal data. These are automated hypotheses; they
-do not replace semantic review or establish maliciousness. Live lookups are
-cached per deployment, paced at one second between requests, and retried up to
-three times. Failures, changed live sources and missing deployment associations
-are reported separately.
-
-Server artifacts are under `~/fake-verified-contracts-data/full-analysis-20261113/`:
-`out/progress.json`, `out/records/`, `out/sources.csv`, `out/summary.json`,
-`run.log`, `run.err`, `exit-status` and `notification.log`. The CSV and summary
-are final outputs; per-source records and progress are available while it runs.
-The server launcher attempts an operator notification on success or failure.
-The manifest records code and survey-summary hashes; restarting the same command
-resumes checkpoints, while changed code or inputs require a fresh output directory.
