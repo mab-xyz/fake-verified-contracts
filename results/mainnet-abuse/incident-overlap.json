@@ -1,0 +1,37 @@
+[
+  {
+    "address": "0xf00a38376c8668fc1f3cd3daeef42e0e44a7fcdb",
+    "name": "DelegateCallProxyOneToOne",
+    "file": "src/test/2021-10/IndexedFinance_exp.sol",
+    "line": 48,
+    "context": "    address private constant CONTROLLER = 0xF00A38376C8668fC1f3Cd3dAeef42E0E44A7Fcdb;"
+  },
+  {
+    "address": "0xfa6de2697d59e88ed7fc4dfe5a33dac43565ea41",
+    "name": "DelegateCallProxyManyToOne",
+    "file": "src/test/2021-10/IndexedFinance_exp.sol",
+    "line": 49,
+    "context": "    address private constant DEFI5 = 0xfa6de2697D59E88Ed7Fc4dFE5A33daC43565ea41;"
+  },
+  {
+    "address": "0x48cb7ba00d087541dc8e2b3738f80fdd1fee8ce8",
+    "name": "TurboVerifier",
+    "file": "src/test/2026-06/AztecEscapeHatch_exp.sol",
+    "line": 11,
+    "context": "// Verifier : 0x48cb7ba00d087541dc8e2b3738f80fdd1fee8ce8 (TurboVerifier / Turbo-PLONK)"
+  },
+  {
+    "address": "0x2a7fff44c19f39468064ab5e5c304de01d591675",
+    "name": "USM",
+    "file": "src/test/2026-08/USM_exp.sol",
+    "line": 11,
+    "context": "// Victim (USM):       0x2a7FFf44C19f39468064ab5e5c304De01D591675"
+  },
+  {
+    "address": "0x2a7fff44c19f39468064ab5e5c304de01d591675",
+    "name": "USM",
+    "file": "src/test/2026-08/USM_exp.sol",
+    "line": 68,
+    "context": "    IUSM constant USM = IUSM(0x2a7FFf44C19f39468064ab5e5c304De01D591675);"
+  }
+]

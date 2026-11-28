@@ -1,6 +1,11 @@
 # WorstLLM: one family, confirmed testnet execution
 
 **Used on chain: yes, on Hoodi. Mainnet execution is not established.**
+**An LLM running on chain: unverified.** The project name and expensive
+multi-contract execution do not establish inference, model architecture,
+weights, training, or authorship. Treat WorstLLM as a family label, not a
+confirmed description of what the code computes.
+
 The family contains near-empty Yul programs that emit their runtime as a long
 hex literal through `verbatim_0i_0o`. This is evidence of source opacity, not
 evidence of a malicious application or deceptive submission.
@@ -47,6 +52,9 @@ Checked November 28, 2026:
   internal calls, off-chain `eth_call`, unverified parent contracts, and indexer
   gaps are not excluded. A checked mainnet internal-transactions response
   explicitly warns that some internal transactions have not been processed.
+  A later [mainnet case check](networkcontroller.md) found a false-zero counter
+  for a demonstrably active phishing contract. Do not use these counters to
+  infer inactivity; the WorstLLM mainnet usage question remains unresolved.
 
 The evidence supports successful execution of a multi-contract computation on
 testnet. It does not establish real customers, economically meaningful use,
@@ -72,3 +80,7 @@ original program, and the `WorstLLM` names alone do not explain it.
 Group related components in any prevalence report. Expose the literal-runtime
 representation alongside the match status, and seek the original build inputs
 and reproducible toolchain before treating the family as source-transparent.
+
+The current malicious-contract search prioritizes Ethereum mainnet. This family
+is not a maliciousness finding; further work is driven by abuse evidence rather
+than its name or opacity rank. See [mainnet search](../research/mainnet-search.md).

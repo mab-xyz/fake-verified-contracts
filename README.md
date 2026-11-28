@@ -113,6 +113,21 @@ recall, or malicious-use prevalence.
 
 ## Families and actual use
 
+**Current investigation: [malicious contracts on Ethereum mainnet](research/mainnet-search.md).**
+No case is promoted as malicious merely because its verified source is opaque.
+Reported attacker addresses, actual transaction behavior and verification
+provenance take priority over hex-dominance rankings. WorstLLM is not a confirmed
+on-chain LLM or malicious application; PeerCashChunk is a data-storage example.
+
+The first corroborated case is
+**[NetworkController](families/networkcontroller.md)** on Ethereum mainnet:
+independent phishing reports identify the exact address, and chain receipts
+confirm reported ETH transfers. Its source is readable Solidity. It demonstrates
+malicious use of a verified contract; it does not establish byte-dump verification
+abuse or that a verification badge was used in the reported incidents.
+The broader lookup found 257 verified addresses present in abuse lists, with
+256 others still requiring investigation.
+
 [Family case studies](families/README.md) group related wrappers before counting
 independent cases:
 

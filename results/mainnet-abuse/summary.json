@@ -1,0 +1,15 @@
+{
+  "chain_id": 1,
+  "input_records": 5305,
+  "input_addresses": 5304,
+  "matched_addresses_by_provenance": {
+    "mew-darklist": 124,
+    "scamsniffer-address-list": 133
+  },
+  "controls": {
+    "control-positive": 1
+  },
+  "leads_sha256": "2c0cf3787ccdea30c3a42abd116800849f22bc050370f5e17defb0b5bee2efd7",
+  "completed_at": "2026-11-28T07:49:50.908947+00:00",
+  "limitation": "Reported leads matched to verification metadata; incident roles, malicious behavior and source opacity require investigation."
+}

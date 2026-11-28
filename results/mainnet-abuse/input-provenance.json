@@ -1,0 +1,17 @@
+{
+  "collected_at": "2026-11-28T07:48:42.473702+00:00",
+  "sources": {
+    "scamsniffer": {
+      "commit": "34c1f6ffc6a2ad607242f8d2c50a2ca5766746a5",
+      "sha256": "65f30b21167fc43e862a214d46d115479da54f7986dd7f1b938cf09ae7bb5506"
+    },
+    "mew": {
+      "commit": "8f86cba9b58db79608ece8fa784775b3c41e2e26",
+      "sha256": "cd6d4491e0309c17f79c1c3245fb46b069077e9c0bdc00a9dbe08f3770f9dbab"
+    },
+    "defihacklabs": {
+      "commit": "a2c51fdbcaa7c684f01c13353b61f3501470b363",
+      "sha256": "acfd671b6a89f59738a0740784aaa4f49d3fed6057f8b97b11f5aa1d2d79514c"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "chain_id": 1,
+  "address": "0x00000f312c54d0dd25888ee9cdc3dee988700000",
+  "checked_at": "2026-11-28T07:56:02.951052+00:00",
+  "verification": {
+    "api_url": "https://sourcify.dev/server/v2/contract/1/0x00000f312c54d0dd25888ee9cdc3dee988700000?fields=all",
+    "match": "match",
+    "runtime_match": "match",
+    "creation_match": "match",
+    "verified_at": "2024-08-08T16:33:48Z",
+    "name": "NetworkController",
+    "sources": [
+      {
+        "path": "Math.sol",
+        "sha256": "8059d642ec219d0b9b62fbc76912079529cf494cac988abe5e371f1168b29b0f",
+        "code_chars": 3465,
+        "data_chars": 0
+      },
+      {
+        "path": "Context.sol",
+        "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a",
+        "code_chars": 196,
+        "data_chars": 0
+      },
+      {
+        "path": "Ownable.sol",
+        "sha256": "9d78bd0e818b158028955f235748b272dad0124945dd627bba19dbff3ec4743a",
+        "code_chars": 812,
+        "data_chars": 0
+      },
+      {
+        "path": "NetworkController.sol",
+        "sha256": "488b77272ec6fdb7d3ccd97de465b12564b83567e7bdfef28211897b0cefd95d",
+        "code_chars": 1545,
+        "data_chars": 0
+      }
+    ]
+  },
+  "runtime": {
+    "rpc_url": "https://ethereum-rpc.publicnode.com",
+    "block_tag": "latest",
+    "bytes": 4557,
+    "sha256": "9c84da199ccf736e830557b03d9755b4427deeb6e46e2a041c91b63cb68da601",
+    "matches_sourcify_recorded_onchain_code": true
+  },
+  "transactions": [
+    {
+      "hash": "0xd39694af121f794b36d9461bc6adba6684afbb7e395345c97d8116686893089b",
+      "from_address": "0xd50d5c19ad6d57b9f3a5490b5d9769e90b521e3b",
+      "to": "0x00000f312c54d0dd25888ee9cdc3dee988700000",
+      "value_wei": "14909763369267460108",
+      "value_eth": "14.909763369267460108",
+      "block": 18030769,
+      "selector": "0x9c9316c5",
+      "receipt_status": 1,
+      "gas_used": 23511
+    },
+    {
+      "hash": "0x10b20e6b106ee60a46314265ab20524d6cf328f6c59a08ebbf38242ec1139346",
+      "from_address": "0x8ae0e9383349b839a5610537853407a9b0bd062b",
+      "to": "0x00000f312c54d0dd25888ee9cdc3dee988700000",
+      "value_wei": "4478338509693224171",
+      "value_eth": "4.478338509693224171",
+      "block": 19009067,
+      "selector": "0x9c9316c5",
+      "receipt_status": 1,
+      "gas_used": 23511
+    }
+  ],
+  "abi_functions": [
+    "approveWithdraw",
+    "beneficiary",
+    "forwarding",
+    "owner",
+    "renounceOwnership",
+    "setBeneficiary",
+    "setForwarding",
+    "transferOwnership",
+    "withdraw",
+    "withdrawTo",
+    "withdrawToBulk"
+  ],
+  "selector_check": {
+    "signature": "NetworkMerge()",
+    "selector": "0x9c9316c5",
+    "derived_by": "cast sig",
+    "declared_in_abi": false
+  },
+  "explorer_counter": {
+    "transactions_count": "0",
+    "token_transfers_count": "0",
+    "gas_usage_count": "0",
+    "validations_count": "0"
+  },
+  "counter_is_reliable_absence_evidence": false,
+  "trace_lookup": "Explorer internal-transaction request timed out; onward fund flow not independently established in this case record.",
+  "references": [
+    {
+      "role": "security-vendor incident attribution",
+      "url": "https://blockaid.io/blog/wallet-drainers-vitalik-metamask"
+    },
+    {
+      "role": "victim statement with exact transaction",
+      "url": "https://forum.ssv.network/t/compensation-for-victim-of-the-ssv-network-discord-hack-on-2023-08-30/1165"
+    },
+    {
+      "role": "automated suspicious-transfer report",
+      "url": "https://metasleuth.io/report/36917d879833eef57a6abee3b8569c8f"
+    }
+  ],
+  "conclusion": "Documented malicious-use mainnet infrastructure with a readable verified Solidity source; not established as a byte-dump verification abuse or attacker-submitted verification."
+}

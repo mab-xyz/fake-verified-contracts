@@ -15,3 +15,11 @@ Together these two families account for 124 of the 163 automatically flagged
 wrapper source hashes. Counting each chunk as a separate suspicious application
 would greatly exaggerate the number of independent cases. The remaining 39
 wrapper hashes are not classified by these two case studies.
+
+## Mainnet malicious-use investigation
+
+[NetworkController](networkcontroller.md) is a separately corroborated mainnet
+phishing-infrastructure case. It has readable verified Solidity, not a byte-dump
+wrapper, and was found by matching independent abuse reports against the full
+verification export. The [mainnet search](../research/mainnet-search.md) records
+257 reported-address matches and the limits of those leads.
