@@ -6,6 +6,28 @@ the bytes while leaving the program's logic buried in those bytes. A user who
 interprets “verified” as “the original, inspectable program is available” can
 therefore draw a stronger conclusion than the verification supports.
 
+This is the complete “source” of a contract Sourcify reports as a runtime
+`match` (EIP-4788 beacon roots, `0x000F3df6D732807Ef1319fB7B8bB8522d0Beac02`,
+comments trimmed; [full fixture](tests/fixtures/eip4788.json)):
+
+```yul
+object "BeaconRootsPredeploy" {
+    code {
+        verbatim_0i_0o(hex"60618060095f395ff3")
+    }
+    object "runtime" {
+        code {
+            verbatim_0i_0o(hex"3373fffffffffffffffffffffffffffffffffffffffe14604d57602036146024575f5ffd5b5f35801560495762001fff810690815414603c575f5ffd5b62001fff01545f5260205ff35b5f5ffd5b62001fff42064281555f359062001fff015500")
+        }
+    }
+}
+```
+
+It compiles to exactly the deployed bytes, so verification succeeds. Yet it
+contains no function, no branch, no name: every behavior of the contract, such
+as who may write and what is stored where, is inside the hex literal. Reading
+this “verified source” is the same work as disassembling an unverified contract.
+
 This repository documents that problem, its significance, the evidence for its
 scale, and possible mitigations. It also provides a detector and a reproducible
 survey. “Fake verified” describes the misleading interpretation of a verification
