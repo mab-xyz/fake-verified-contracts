@@ -70,8 +70,8 @@ Two examples demonstrate the mechanism on legitimate system contracts.
 
 ## Malicious examples
 
-**We have not confirmed malicious fake-source or byte-dump verification abuse
-in the wild.** The examples above demonstrate the mechanism on legitimate
+We have not confirmed malicious fake-source or byte-dump verification abuse
+in the wild. The examples above demonstrate the mechanism on legitimate
 contracts. Exploitation for malicious purposes remains unproven in this
 investigation; this is not proof that it has never occurred.
 
@@ -91,12 +91,12 @@ which files triggered the screen; the [deployment listing](results/source-domina
 covers all surveyed chains and can be filtered to `chain_id = 1`.
 
 Automated analysis flags **39 literal-runtime wrapper source hashes at 39
-mainnet addresses** within that pool. Of these, **31 belong to WorstLLM**,
-illustrating why components must be grouped into families rather than counted
-as independent cases. Other selected sources contain address lists, constants,
-embedded child-contract bytecode, or application data. Neither the 4,721-address
-pool nor the 39 wrapper flags is a count of malicious contracts or observed
-exploitation. See the [mainnet investigation](research/mainnet-search.md) for
+mainnet addresses** within that pool. Of these, **31 belong to WorstLLM** discussed below. 
+Other selected sources contain address lists, constants,
+embedded child-contract bytecode, or application data.
+
+Neither the 4,721-address
+pool seems to be malicious. See the [mainnet investigation](research/mainnet-search.md) for
 the evidence checks and limitations.
 
 ## Families
