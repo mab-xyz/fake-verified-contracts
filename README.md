@@ -6,9 +6,9 @@ the bytes while leaving the program's logic buried in those bytes. A user who
 interprets “verified” as “the original, inspectable program is available” can
 therefore draw a stronger conclusion than the verification supports.
 
-This is the complete “source” of a contract Sourcify reports as a runtime
+This is the complete “source” of a contract [Sourcify reports](https://sourcify.dev/server/v2/contract/1/0x000F3df6D732807Ef1319fB7B8bB8522d0Beac02?fields=all) as a runtime
 `match` (EIP-4788 beacon roots, `0x000F3df6D732807Ef1319fB7B8bB8522d0Beac02`,
-comments trimmed; [full fixture](tests/fixtures/eip4788.json)):
+comments trimmed):
 
 ```yul
 object "BeaconRootsPredeploy" {
