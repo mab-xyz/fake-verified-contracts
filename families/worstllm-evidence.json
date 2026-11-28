@@ -1,0 +1,1640 @@
+{
+  "checked_at": "2026-11-28T07:28:34.058589+00:00",
+  "snapshot": "2026-11-13 Sourcify v2",
+  "inventory": [
+    {
+      "family": "worstllm",
+      "source_hash": "59decaafa700149eed310c960d47af137542bf3e4ba3ca01bb1337a8b5bf2ead",
+      "path": "WorstLLMPart14.yul",
+      "compilation_id": "68bbdcd1-96f0-4ed6-b6f2-fc162b241127",
+      "chain_id": 560048,
+      "address": "0x03c4c2b31ad0a72e19aacbc3d55978542980fe31",
+      "name": "WorstLLMPart14",
+      "source_data_fraction": 0.9960592128530289
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "64bc3f2a2a66c9c1670fd6822f27e7286753f506a73c279092b128f1a109345a",
+      "path": "WorstLLMPart15.yul",
+      "compilation_id": "95c1b1c2-b33f-4058-88eb-e8a4f9e48e67",
+      "chain_id": 560048,
+      "address": "0x580f880e4edf5e10be6497d1330fba94e3fde781",
+      "name": "WorstLLMPart15",
+      "source_data_fraction": 0.9960892454249185
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "60b11a3851509f48b6ed8a3ad838b5ac8d73de7447d174cd66cd1b264f6fa691",
+      "path": "WorstLLMPart23.yul",
+      "compilation_id": "2a46632e-4703-48f9-a8f5-2b9ed56a77be",
+      "chain_id": 560048,
+      "address": "0x88cf25febc8c2e46e234e5a993996bc12f864f97",
+      "name": "WorstLLMPart23",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "6413cbe127efb9a85c1f43a154068551fe57f90d564ba09494f18527268906fc",
+      "path": "WorstLLMPart2.yul",
+      "compilation_id": "5251e193-1c72-4551-a0a0-cb1f832a9937",
+      "chain_id": 1,
+      "address": "0xcab13eddd13e701d4f93b910f79921842da9c9d8",
+      "name": "WorstLLMPart2",
+      "source_data_fraction": 0.9907721616955408
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "12c599c77de4c146c2435a46172faf3f768540500778bae389ffedf70a686a50",
+      "path": "WorstLLMPart20.yul",
+      "compilation_id": "55bf46ca-2dc7-4310-a793-6217300607c8",
+      "chain_id": 1,
+      "address": "0x3e96d8dbb3cfdff79a844dbdb1336ec432041afe",
+      "name": "WorstLLMPart20",
+      "source_data_fraction": 0.9960592128530289
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "34381f7690417bbf9778b20d1f27a00ab9e35cefa47a8ad8714ca84f9af4b74a",
+      "path": "WorstLLMPart7.yul",
+      "compilation_id": "e81629cc-0488-4be9-bb9a-3b4096b458df",
+      "chain_id": 560048,
+      "address": "0xd2aa64cdb2d93d69ec562ac716542653a1d6744a",
+      "name": "WorstLLMPart7",
+      "source_data_fraction": 0.9922192661010993
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "eddab53fdaee0337b75667a226ff073574d06d434a93464540b1ab1fcc113d73",
+      "path": "WorstLLMPart19.yul",
+      "compilation_id": "fc5f7451-1a0a-459c-96b0-268cd824146a",
+      "chain_id": 1,
+      "address": "0xb3112da2c38065c670629d6489272a3e3d7e0677",
+      "name": "WorstLLMPart19",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "8d8dc6f253416299fa8564d029740e90d2f609653095a1c203deeee6ce7f3032",
+      "path": "WorstLLMPart4.yul",
+      "compilation_id": "fff41095-4e6e-45da-a77f-3ca2c1f72bcd",
+      "chain_id": 560048,
+      "address": "0x9b545692722181d409ae24501298f1e832582e3f",
+      "name": "WorstLLMPart4",
+      "source_data_fraction": 0.9922192661010993
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "4236f35d75b8d39c6e06eda2bb796eb044f97aedf67b2efc6c9b28f9c153adf6",
+      "path": "WorstLLMPart21.yul",
+      "compilation_id": "48f55272-df52-44a7-9b0c-6ef563f70a5a",
+      "chain_id": 560048,
+      "address": "0xbb001e2bc69708399a89fe7f433a6a5d817b3581",
+      "name": "WorstLLMPart21",
+      "source_data_fraction": 0.9960892454249185
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "45fa9b7f633cbbcd117ff7b6b1328c76de31ae17adeea44ed872cc2b30d3d8d7",
+      "path": "WorstLLMPart25.yul",
+      "compilation_id": "851cad2e-0c05-4cf3-b953-9c7a7b47eb05",
+      "chain_id": 560048,
+      "address": "0xe6d8d77d9b72ee2bb95b3ca993c881140ef71e6b",
+      "name": "WorstLLMPart25",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "fdbc1c7aba24729716f39fbfa922a0823e212ff17ac1640ccaf3d2e781a2c879",
+      "path": "WorstLLMPart18.yul",
+      "compilation_id": "633f0a5e-fabb-4bf4-899a-5e59805ce8fa",
+      "chain_id": 1,
+      "address": "0xec6e3280f22204c418f97cb196ee38dedb9361af",
+      "name": "WorstLLMPart18",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "5eaeb60c82a9ebb23550fbb633d04dd0eb5db04d38e28314fc3ae11b015c77ab",
+      "path": "WorstLLMPart10.yul",
+      "compilation_id": "6b215213-fcfe-46ef-9173-5b26e91cf6f5",
+      "chain_id": 560048,
+      "address": "0xa4856b62f4a4b8371809dffedb3ee3af2dc90f9a",
+      "name": "WorstLLMPart10",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "c8374a47e1c8381acefd4f2ce74da09c824303f3f1088ad4cde4fe2ab530c15e",
+      "path": "WorstLLMPart17.yul",
+      "compilation_id": "a3055290-86d2-446f-94bb-3711cc778fa5",
+      "chain_id": 560048,
+      "address": "0x58f1426a6d87bed0658c04bfda390aa0d5c76f1f",
+      "name": "WorstLLMPart17",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "1b7d7d0f28c280b31379e8adafc30196cd7c8cb24aae24aaf7e47c4e6e42745e",
+      "path": "WorstLLMPart9.yul",
+      "compilation_id": "2efb1f53-1688-465f-8552-6159bea69e16",
+      "chain_id": 1,
+      "address": "0xc5fa81cc6ef0fa9c5af24f28f3b08b7096e2c53e",
+      "name": "WorstLLMPart9",
+      "source_data_fraction": 0.9961142169520419
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "5eaeb60c82a9ebb23550fbb633d04dd0eb5db04d38e28314fc3ae11b015c77ab",
+      "path": "WorstLLMPart10.yul",
+      "compilation_id": "6b215213-fcfe-46ef-9173-5b26e91cf6f5",
+      "chain_id": 1,
+      "address": "0xa4856b62f4a4b8371809dffedb3ee3af2dc90f9a",
+      "name": "WorstLLMPart10",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "59decaafa700149eed310c960d47af137542bf3e4ba3ca01bb1337a8b5bf2ead",
+      "path": "WorstLLMPart14.yul",
+      "compilation_id": "68bbdcd1-96f0-4ed6-b6f2-fc162b241127",
+      "chain_id": 1,
+      "address": "0x03c4c2b31ad0a72e19aacbc3d55978542980fe31",
+      "name": "WorstLLMPart14",
+      "source_data_fraction": 0.9960592128530289
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "60b11a3851509f48b6ed8a3ad838b5ac8d73de7447d174cd66cd1b264f6fa691",
+      "path": "WorstLLMPart23.yul",
+      "compilation_id": "2a46632e-4703-48f9-a8f5-2b9ed56a77be",
+      "chain_id": 1,
+      "address": "0x88cf25febc8c2e46e234e5a993996bc12f864f97",
+      "name": "WorstLLMPart23",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "8bf98d08eaf97ce71bcb446b7169e45b30ddf59a1f590cc9452a558f6931a040",
+      "path": "WorstLLMPart24.yul",
+      "compilation_id": "a6b0ca40-62c7-4256-9ae7-8ab3d6d54198",
+      "chain_id": 1,
+      "address": "0x72bb86018b1c63d19934f39b756dada44c80610b",
+      "name": "WorstLLMPart24",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "6413cbe127efb9a85c1f43a154068551fe57f90d564ba09494f18527268906fc",
+      "path": "WorstLLMPart2.yul",
+      "compilation_id": "5251e193-1c72-4551-a0a0-cb1f832a9937",
+      "chain_id": 560048,
+      "address": "0x86ac1fdcfb7ff71d8f9686fc0f15a1d831e0f9c3",
+      "name": "WorstLLMPart2",
+      "source_data_fraction": 0.9907721616955408
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "72458ee6cd19939d6e6a647dbbc6a069a62a8f181944201084cb5c91bd4fbd39",
+      "path": "WorstLLMPart8.yul",
+      "compilation_id": "0beaa3cb-3833-49ec-aa4b-4abc8e59c26c",
+      "chain_id": 560048,
+      "address": "0x67cc0f91191ccbdf0435fc288578a1e8ce082152",
+      "name": "WorstLLMPart8",
+      "source_data_fraction": 0.9960843753947202
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "67a63f4976d913eb815c6cc590e5ca787a9b1f001d28ccbb3a0fa9da1d565b5d",
+      "path": "WorstLLMPart28.yul",
+      "compilation_id": "50c7757f-e723-45b1-849c-0c6d96a13d18",
+      "chain_id": 560048,
+      "address": "0xaf1075cb9cb112c6ace0bf776d6354db9e49b160",
+      "name": "WorstLLMPart28",
+      "source_data_fraction": 0.9964946971058781
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "d6bcf57e97dfae833b7d1298009db36b4c50b95e571be88742a5cf96fc952ef1",
+      "path": "WorstLLMPart3.yul",
+      "compilation_id": "707d05eb-3120-4fae-a1cf-aaf12add4dc7",
+      "chain_id": 1,
+      "address": "0x9b545692722181d409ae24501298f1e832582e3f",
+      "name": "WorstLLMPart3",
+      "source_data_fraction": 0.9635551375499647
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "34381f7690417bbf9778b20d1f27a00ab9e35cefa47a8ad8714ca84f9af4b74a",
+      "path": "WorstLLMPart7.yul",
+      "compilation_id": "e81629cc-0488-4be9-bb9a-3b4096b458df",
+      "chain_id": 1,
+      "address": "0xd2aa64cdb2d93d69ec562ac716542653a1d6744a",
+      "name": "WorstLLMPart7",
+      "source_data_fraction": 0.9922192661010993
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "5fe80ab7dd166a62be90c4bd5d874408b38488409d6908d6ea4636bcd70548d8",
+      "path": "WorstLLMPart5.yul",
+      "compilation_id": "4ada6a5e-305a-4ab4-b34c-284109f649cc",
+      "chain_id": 560048,
+      "address": "0xd8cd83285ed97de0e5c0899b969a8b28b1be3589",
+      "name": "WorstLLMPart5",
+      "source_data_fraction": 0.9922192661010993
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "fdbc1c7aba24729716f39fbfa922a0823e212ff17ac1640ccaf3d2e781a2c879",
+      "path": "WorstLLMPart18.yul",
+      "compilation_id": "633f0a5e-fabb-4bf4-899a-5e59805ce8fa",
+      "chain_id": 560048,
+      "address": "0xec6e3280f22204c418f97cb196ee38dedb9361af",
+      "name": "WorstLLMPart18",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "79c2d63fa47736255ae6946ec4935d4f4fbea4fcba16e499d74c2d4121bff74d",
+      "path": "WorstLLMPart29.yul",
+      "compilation_id": "1e76a74a-79ff-4f13-bf84-f99a0f6ebecb",
+      "chain_id": 1,
+      "address": "0x8cd068219b996a3e2c5ad7f903748ba997479e12",
+      "name": "WorstLLMPart29",
+      "source_data_fraction": 0.9955004326507066
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "e724dea2288b28e4850dd4f8f89f3723a44991437f1bdf082fb856f92c05df02",
+      "path": "WorstLLMPart26.yul",
+      "compilation_id": "939471af-5294-4a4e-b482-0f0e4dfc8f46",
+      "chain_id": 560048,
+      "address": "0x9a952f14e6aff5058f60c53702ba7edd027a0e20",
+      "name": "WorstLLMPart26",
+      "source_data_fraction": 0.9960592128530289
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "97942e0d95430733cb60b2374c47acbfa4ccfcc69341f8c2a606b131c438a741",
+      "path": "WorstLLMPart1.yul",
+      "compilation_id": "c08f7a4e-a8a8-450c-9b9e-0f7a9b3f7b4e",
+      "chain_id": 1,
+      "address": "0x86ac1fdcfb7ff71d8f9686fc0f15a1d831e0f9c3",
+      "name": "WorstLLMPart1",
+      "source_data_fraction": 0.9968401524881251
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "c8374a47e1c8381acefd4f2ce74da09c824303f3f1088ad4cde4fe2ab530c15e",
+      "path": "WorstLLMPart17.yul",
+      "compilation_id": "a3055290-86d2-446f-94bb-3711cc778fa5",
+      "chain_id": 1,
+      "address": "0x58f1426a6d87bed0658c04bfda390aa0d5c76f1f",
+      "name": "WorstLLMPart17",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "3481cac59c0eb5514e10ff533a2a5050bc50152d9ab9f5e88cddeaa56363abd3",
+      "path": "WorstLLMPart30.yul",
+      "compilation_id": "9a2b39af-dc5b-4491-bfaf-256669d3cb46",
+      "chain_id": 1,
+      "address": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+      "name": "WorstLLMPart30",
+      "source_data_fraction": 0.9958552526701737
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "129719328fe1b653a7590606f85130105dd14827b017168dd944dc2851dda3ed",
+      "path": "engine.yul",
+      "compilation_id": "463e7ec2-7311-4872-abcb-eb01067a1ca0",
+      "chain_id": 560048,
+      "address": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+      "name": "WorstLLMEngine",
+      "source_data_fraction": 0.9958526080714628
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "717546e2eb4a2d5ec6498ff8d5291b80f6ed7e29bcefa24df87f02a82a9d89d5",
+      "path": "WorstLLMPart0.yul",
+      "compilation_id": "2032f71e-f208-418b-8cdd-95e5524561e9",
+      "chain_id": 560048,
+      "address": "0x17b05893ba14d73e6f2439b6cebc9bfcb4354aca",
+      "name": "WorstLLMPart0",
+      "source_data_fraction": 0.9906293452632852
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "97942e0d95430733cb60b2374c47acbfa4ccfcc69341f8c2a606b131c438a741",
+      "path": "WorstLLMPart1.yul",
+      "compilation_id": "c08f7a4e-a8a8-450c-9b9e-0f7a9b3f7b4e",
+      "chain_id": 560048,
+      "address": "0x450a93b65e3bdee411028644570f0ca9a2e1a7e8",
+      "name": "WorstLLMPart1",
+      "source_data_fraction": 0.9968401524881251
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "51ee30806e76b525a53ad2c60d4fdffda396018f061e737cee963a1639ac6a4d",
+      "path": "WorstLLMPart6.yul",
+      "compilation_id": "806fb798-7481-4815-bddb-bf8a00b327ed",
+      "chain_id": 560048,
+      "address": "0x7e5301ff4d71d3a3d18cff6443d0e3c112cd9224",
+      "name": "WorstLLMPart6",
+      "source_data_fraction": 0.9922192661010993
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "1b7d7d0f28c280b31379e8adafc30196cd7c8cb24aae24aaf7e47c4e6e42745e",
+      "path": "WorstLLMPart9.yul",
+      "compilation_id": "2efb1f53-1688-465f-8552-6159bea69e16",
+      "chain_id": 560048,
+      "address": "0xc5fa81cc6ef0fa9c5af24f28f3b08b7096e2c53e",
+      "name": "WorstLLMPart9",
+      "source_data_fraction": 0.9961142169520419
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "08cdd01a7563d79ed0ac220653aed70067d3b9c323d59cdf3d23b4df704bfd92",
+      "path": "WorstLLMPart11.yul",
+      "compilation_id": "bf69162d-1d37-4604-bfb9-d39f22867688",
+      "chain_id": 560048,
+      "address": "0x26d89c1f44f4d4746c8615802f492fa7cf84825c",
+      "name": "WorstLLMPart11",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "fced0c6ad468cb1d7b7cf005ef5af963a1cb9b35754b130111b14a8af4c8b375",
+      "path": "WorstLLMPart12.yul",
+      "compilation_id": "085e5abd-0f30-4e84-aada-f2fd1e813568",
+      "chain_id": 560048,
+      "address": "0xfffff512e4f8770e437dbddaaaec1b44723236a4",
+      "name": "WorstLLMPart12",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "a31696abc9c53d574fb92e28caeea86cc5d9256fa0ff6617ab596c9bebdc2104",
+      "path": "WorstLLMPart13.yul",
+      "compilation_id": "7d18120c-2f0a-4060-9c12-1c1e765e7b0f",
+      "chain_id": 560048,
+      "address": "0x1529dcbaf697e6791a83e50f30051a4cc9d8373c",
+      "name": "WorstLLMPart13",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "12c599c77de4c146c2435a46172faf3f768540500778bae389ffedf70a686a50",
+      "path": "WorstLLMPart20.yul",
+      "compilation_id": "55bf46ca-2dc7-4310-a793-6217300607c8",
+      "chain_id": 560048,
+      "address": "0x3e96d8dbb3cfdff79a844dbdb1336ec432041afe",
+      "name": "WorstLLMPart20",
+      "source_data_fraction": 0.9960592128530289
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "e33e9f1139109107260b2fe366cf8e66d25f3b1079c190bce26ce0e2cf8e1b29",
+      "path": "WorstLLMPart22.yul",
+      "compilation_id": "d8047b72-ff15-4df6-a787-787e86a85db0",
+      "chain_id": 560048,
+      "address": "0x2047f092a38a3aeaf2846ed1d8b7b0a8da0f9a5a",
+      "name": "WorstLLMPart22",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "4ae7f46b509919c49928054e471104247a6e4171eaa726cb18f963be0b8a440b",
+      "path": "WorstLLMPart27.yul",
+      "compilation_id": "58fd7a75-6a86-4a64-9b4f-bcfb053f67c1",
+      "chain_id": 560048,
+      "address": "0xb0996aeab5c93571b4c0292e618ead06ffe0c87b",
+      "name": "WorstLLMPart27",
+      "source_data_fraction": 0.9960892454249185
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "79c2d63fa47736255ae6946ec4935d4f4fbea4fcba16e499d74c2d4121bff74d",
+      "path": "WorstLLMPart29.yul",
+      "compilation_id": "1e76a74a-79ff-4f13-bf84-f99a0f6ebecb",
+      "chain_id": 560048,
+      "address": "0x8cd068219b996a3e2c5ad7f903748ba997479e12",
+      "name": "WorstLLMPart29",
+      "source_data_fraction": 0.9955004326507066
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "f3bde0046220f9c02d0986afc4d5ebd38ab09abd29a8aa349033a949951550da",
+      "path": "WorstLLMPart32.yul",
+      "compilation_id": "45c1987b-8afe-4d0b-9f71-bdc0c2c68f4c",
+      "chain_id": 560048,
+      "address": "0x7d24d237ecb1e21876ac957c8f7c1b8f9e4628a2",
+      "name": "WorstLLMPart32",
+      "source_data_fraction": 0.9958552526701737
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "57212111aabed804cd47451ae8c356c182b051afddd5adb64ad57b3ddd4cb4b1",
+      "path": "WorstLLMPart31.yul",
+      "compilation_id": "f0848ccc-aee2-4c71-b8c2-671b2cff72a1",
+      "chain_id": 1,
+      "address": "0x450a93b65e3bdee411028644570f0ca9a2e1a7e8",
+      "name": "WorstLLMPart31",
+      "source_data_fraction": 0.99056945955749
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "8d8dc6f253416299fa8564d029740e90d2f609653095a1c203deeee6ce7f3032",
+      "path": "WorstLLMPart4.yul",
+      "compilation_id": "fff41095-4e6e-45da-a77f-3ca2c1f72bcd",
+      "chain_id": 1,
+      "address": "0xd8cd83285ed97de0e5c0899b969a8b28b1be3589",
+      "name": "WorstLLMPart4",
+      "source_data_fraction": 0.9922192661010993
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "5fe80ab7dd166a62be90c4bd5d874408b38488409d6908d6ea4636bcd70548d8",
+      "path": "WorstLLMPart5.yul",
+      "compilation_id": "4ada6a5e-305a-4ab4-b34c-284109f649cc",
+      "chain_id": 1,
+      "address": "0x7e5301ff4d71d3a3d18cff6443d0e3c112cd9224",
+      "name": "WorstLLMPart5",
+      "source_data_fraction": 0.9922192661010993
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "51ee30806e76b525a53ad2c60d4fdffda396018f061e737cee963a1639ac6a4d",
+      "path": "WorstLLMPart6.yul",
+      "compilation_id": "806fb798-7481-4815-bddb-bf8a00b327ed",
+      "chain_id": 1,
+      "address": "0xd6d460181cbaf638d4b2a6fe4c72cc506599f04f",
+      "name": "WorstLLMPart6",
+      "source_data_fraction": 0.9922192661010993
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "08cdd01a7563d79ed0ac220653aed70067d3b9c323d59cdf3d23b4df704bfd92",
+      "path": "WorstLLMPart11.yul",
+      "compilation_id": "bf69162d-1d37-4604-bfb9-d39f22867688",
+      "chain_id": 1,
+      "address": "0x26d89c1f44f4d4746c8615802f492fa7cf84825c",
+      "name": "WorstLLMPart11",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "fced0c6ad468cb1d7b7cf005ef5af963a1cb9b35754b130111b14a8af4c8b375",
+      "path": "WorstLLMPart12.yul",
+      "compilation_id": "085e5abd-0f30-4e84-aada-f2fd1e813568",
+      "chain_id": 1,
+      "address": "0xfffff512e4f8770e437dbddaaaec1b44723236a4",
+      "name": "WorstLLMPart12",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "a31696abc9c53d574fb92e28caeea86cc5d9256fa0ff6617ab596c9bebdc2104",
+      "path": "WorstLLMPart13.yul",
+      "compilation_id": "7d18120c-2f0a-4060-9c12-1c1e765e7b0f",
+      "chain_id": 1,
+      "address": "0x1529dcbaf697e6791a83e50f30051a4cc9d8373c",
+      "name": "WorstLLMPart13",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "64bc3f2a2a66c9c1670fd6822f27e7286753f506a73c279092b128f1a109345a",
+      "path": "WorstLLMPart15.yul",
+      "compilation_id": "95c1b1c2-b33f-4058-88eb-e8a4f9e48e67",
+      "chain_id": 1,
+      "address": "0x580f880e4edf5e10be6497d1330fba94e3fde781",
+      "name": "WorstLLMPart15",
+      "source_data_fraction": 0.9960892454249185
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "7459747a64d4ff7dacb109ea726ccef47c4962369a279af4c4ef7528e50b9246",
+      "path": "WorstLLMPart16.yul",
+      "compilation_id": "f6f5fec8-c70c-4e19-b812-55c7d7f2010f",
+      "chain_id": 1,
+      "address": "0x87091abbd0d5faa2987250287b28bfd076f5aff4",
+      "name": "WorstLLMPart16",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "4236f35d75b8d39c6e06eda2bb796eb044f97aedf67b2efc6c9b28f9c153adf6",
+      "path": "WorstLLMPart21.yul",
+      "compilation_id": "48f55272-df52-44a7-9b0c-6ef563f70a5a",
+      "chain_id": 1,
+      "address": "0xbb001e2bc69708399a89fe7f433a6a5d817b3581",
+      "name": "WorstLLMPart21",
+      "source_data_fraction": 0.9960892454249185
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "e33e9f1139109107260b2fe366cf8e66d25f3b1079c190bce26ce0e2cf8e1b29",
+      "path": "WorstLLMPart22.yul",
+      "compilation_id": "d8047b72-ff15-4df6-a787-787e86a85db0",
+      "chain_id": 1,
+      "address": "0x2047f092a38a3aeaf2846ed1d8b7b0a8da0f9a5a",
+      "name": "WorstLLMPart22",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "45fa9b7f633cbbcd117ff7b6b1328c76de31ae17adeea44ed872cc2b30d3d8d7",
+      "path": "WorstLLMPart25.yul",
+      "compilation_id": "851cad2e-0c05-4cf3-b953-9c7a7b47eb05",
+      "chain_id": 1,
+      "address": "0xe6d8d77d9b72ee2bb95b3ca993c881140ef71e6b",
+      "name": "WorstLLMPart25",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "e724dea2288b28e4850dd4f8f89f3723a44991437f1bdf082fb856f92c05df02",
+      "path": "WorstLLMPart26.yul",
+      "compilation_id": "939471af-5294-4a4e-b482-0f0e4dfc8f46",
+      "chain_id": 1,
+      "address": "0x9a952f14e6aff5058f60c53702ba7edd027a0e20",
+      "name": "WorstLLMPart26",
+      "source_data_fraction": 0.9960592128530289
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "4ae7f46b509919c49928054e471104247a6e4171eaa726cb18f963be0b8a440b",
+      "path": "WorstLLMPart27.yul",
+      "compilation_id": "58fd7a75-6a86-4a64-9b4f-bcfb053f67c1",
+      "chain_id": 1,
+      "address": "0xb0996aeab5c93571b4c0292e618ead06ffe0c87b",
+      "name": "WorstLLMPart27",
+      "source_data_fraction": 0.9960892454249185
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "67a63f4976d913eb815c6cc590e5ca787a9b1f001d28ccbb3a0fa9da1d565b5d",
+      "path": "WorstLLMPart28.yul",
+      "compilation_id": "50c7757f-e723-45b1-849c-0c6d96a13d18",
+      "chain_id": 1,
+      "address": "0xaf1075cb9cb112c6ace0bf776d6354db9e49b160",
+      "name": "WorstLLMPart28",
+      "source_data_fraction": 0.9964946971058781
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "d6bcf57e97dfae833b7d1298009db36b4c50b95e571be88742a5cf96fc952ef1",
+      "path": "WorstLLMPart3.yul",
+      "compilation_id": "707d05eb-3120-4fae-a1cf-aaf12add4dc7",
+      "chain_id": 560048,
+      "address": "0xcab13eddd13e701d4f93b910f79921842da9c9d8",
+      "name": "WorstLLMPart3",
+      "source_data_fraction": 0.9635551375499647
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "7459747a64d4ff7dacb109ea726ccef47c4962369a279af4c4ef7528e50b9246",
+      "path": "WorstLLMPart16.yul",
+      "compilation_id": "f6f5fec8-c70c-4e19-b812-55c7d7f2010f",
+      "chain_id": 560048,
+      "address": "0x87091abbd0d5faa2987250287b28bfd076f5aff4",
+      "name": "WorstLLMPart16",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "eddab53fdaee0337b75667a226ff073574d06d434a93464540b1ab1fcc113d73",
+      "path": "WorstLLMPart19.yul",
+      "compilation_id": "fc5f7451-1a0a-459c-96b0-268cd824146a",
+      "chain_id": 560048,
+      "address": "0xb3112da2c38065c670629d6489272a3e3d7e0677",
+      "name": "WorstLLMPart19",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "8bf98d08eaf97ce71bcb446b7169e45b30ddf59a1f590cc9452a558f6931a040",
+      "path": "WorstLLMPart24.yul",
+      "compilation_id": "a6b0ca40-62c7-4256-9ae7-8ab3d6d54198",
+      "chain_id": 560048,
+      "address": "0x72bb86018b1c63d19934f39b756dada44c80610b",
+      "name": "WorstLLMPart24",
+      "source_data_fraction": 0.9921694608975002
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "57212111aabed804cd47451ae8c356c182b051afddd5adb64ad57b3ddd4cb4b1",
+      "path": "WorstLLMPart31.yul",
+      "compilation_id": "f0848ccc-aee2-4c71-b8c2-671b2cff72a1",
+      "chain_id": 560048,
+      "address": "0x6333e0a2db02061453ffccc7c4a4e4b82a39f861",
+      "name": "WorstLLMPart31",
+      "source_data_fraction": 0.99056945955749
+    },
+    {
+      "family": "worstllm",
+      "source_hash": "72458ee6cd19939d6e6a647dbbc6a069a62a8f181944201084cb5c91bd4fbd39",
+      "path": "WorstLLMPart8.yul",
+      "compilation_id": "0beaa3cb-3833-49ec-aa4b-4abc8e59c26c",
+      "chain_id": 1,
+      "address": "0x67cc0f91191ccbdf0435fc288578a1e8ce082152",
+      "name": "WorstLLMPart8",
+      "source_data_fraction": 0.9960843753947202
+    }
+  ],
+  "distinct_sources": 34,
+  "distinct_deployments": 64,
+  "explorer_counters": [
+    {
+      "chain_id": 560048,
+      "address": "0x03c4c2b31ad0a72e19aacbc3d55978542980fe31",
+      "name": "WorstLLMPart14",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x03c4c2b31ad0a72e19aacbc3d55978542980fe31/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x580f880e4edf5e10be6497d1330fba94e3fde781",
+      "name": "WorstLLMPart15",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x580f880e4edf5e10be6497d1330fba94e3fde781/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x88cf25febc8c2e46e234e5a993996bc12f864f97",
+      "name": "WorstLLMPart23",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x88cf25febc8c2e46e234e5a993996bc12f864f97/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xcab13eddd13e701d4f93b910f79921842da9c9d8",
+      "name": "WorstLLMPart2",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xcab13eddd13e701d4f93b910f79921842da9c9d8/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x3e96d8dbb3cfdff79a844dbdb1336ec432041afe",
+      "name": "WorstLLMPart20",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x3e96d8dbb3cfdff79a844dbdb1336ec432041afe/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xd2aa64cdb2d93d69ec562ac716542653a1d6744a",
+      "name": "WorstLLMPart7",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xd2aa64cdb2d93d69ec562ac716542653a1d6744a/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xb3112da2c38065c670629d6489272a3e3d7e0677",
+      "name": "WorstLLMPart19",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xb3112da2c38065c670629d6489272a3e3d7e0677/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x9b545692722181d409ae24501298f1e832582e3f",
+      "name": "WorstLLMPart4",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x9b545692722181d409ae24501298f1e832582e3f/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xbb001e2bc69708399a89fe7f433a6a5d817b3581",
+      "name": "WorstLLMPart21",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xbb001e2bc69708399a89fe7f433a6a5d817b3581/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xe6d8d77d9b72ee2bb95b3ca993c881140ef71e6b",
+      "name": "WorstLLMPart25",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xe6d8d77d9b72ee2bb95b3ca993c881140ef71e6b/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xec6e3280f22204c418f97cb196ee38dedb9361af",
+      "name": "WorstLLMPart18",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xec6e3280f22204c418f97cb196ee38dedb9361af/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xa4856b62f4a4b8371809dffedb3ee3af2dc90f9a",
+      "name": "WorstLLMPart10",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xa4856b62f4a4b8371809dffedb3ee3af2dc90f9a/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x58f1426a6d87bed0658c04bfda390aa0d5c76f1f",
+      "name": "WorstLLMPart17",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x58f1426a6d87bed0658c04bfda390aa0d5c76f1f/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xc5fa81cc6ef0fa9c5af24f28f3b08b7096e2c53e",
+      "name": "WorstLLMPart9",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xc5fa81cc6ef0fa9c5af24f28f3b08b7096e2c53e/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xa4856b62f4a4b8371809dffedb3ee3af2dc90f9a",
+      "name": "WorstLLMPart10",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xa4856b62f4a4b8371809dffedb3ee3af2dc90f9a/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x03c4c2b31ad0a72e19aacbc3d55978542980fe31",
+      "name": "WorstLLMPart14",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x03c4c2b31ad0a72e19aacbc3d55978542980fe31/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x88cf25febc8c2e46e234e5a993996bc12f864f97",
+      "name": "WorstLLMPart23",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x88cf25febc8c2e46e234e5a993996bc12f864f97/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x72bb86018b1c63d19934f39b756dada44c80610b",
+      "name": "WorstLLMPart24",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x72bb86018b1c63d19934f39b756dada44c80610b/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x86ac1fdcfb7ff71d8f9686fc0f15a1d831e0f9c3",
+      "name": "WorstLLMPart2",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x86ac1fdcfb7ff71d8f9686fc0f15a1d831e0f9c3/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x67cc0f91191ccbdf0435fc288578a1e8ce082152",
+      "name": "WorstLLMPart8",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x67cc0f91191ccbdf0435fc288578a1e8ce082152/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xaf1075cb9cb112c6ace0bf776d6354db9e49b160",
+      "name": "WorstLLMPart28",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xaf1075cb9cb112c6ace0bf776d6354db9e49b160/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x9b545692722181d409ae24501298f1e832582e3f",
+      "name": "WorstLLMPart3",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x9b545692722181d409ae24501298f1e832582e3f/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xd2aa64cdb2d93d69ec562ac716542653a1d6744a",
+      "name": "WorstLLMPart7",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xd2aa64cdb2d93d69ec562ac716542653a1d6744a/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xd8cd83285ed97de0e5c0899b969a8b28b1be3589",
+      "name": "WorstLLMPart5",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xd8cd83285ed97de0e5c0899b969a8b28b1be3589/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xec6e3280f22204c418f97cb196ee38dedb9361af",
+      "name": "WorstLLMPart18",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xec6e3280f22204c418f97cb196ee38dedb9361af/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x8cd068219b996a3e2c5ad7f903748ba997479e12",
+      "name": "WorstLLMPart29",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x8cd068219b996a3e2c5ad7f903748ba997479e12/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x9a952f14e6aff5058f60c53702ba7edd027a0e20",
+      "name": "WorstLLMPart26",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x9a952f14e6aff5058f60c53702ba7edd027a0e20/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x86ac1fdcfb7ff71d8f9686fc0f15a1d831e0f9c3",
+      "name": "WorstLLMPart1",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x86ac1fdcfb7ff71d8f9686fc0f15a1d831e0f9c3/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x58f1426a6d87bed0658c04bfda390aa0d5c76f1f",
+      "name": "WorstLLMPart17",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x58f1426a6d87bed0658c04bfda390aa0d5c76f1f/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+      "name": "WorstLLMPart30",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xea684992a60507cf5a150fd9f0e7e649bab9f96a/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+      "name": "WorstLLMEngine",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xea684992a60507cf5a150fd9f0e7e649bab9f96a/counters",
+      "counters": {
+        "transactions_count": "6",
+        "token_transfers_count": "0",
+        "gas_usage_count": "46234385",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x17b05893ba14d73e6f2439b6cebc9bfcb4354aca",
+      "name": "WorstLLMPart0",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x17b05893ba14d73e6f2439b6cebc9bfcb4354aca/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x450a93b65e3bdee411028644570f0ca9a2e1a7e8",
+      "name": "WorstLLMPart1",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x450a93b65e3bdee411028644570f0ca9a2e1a7e8/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x7e5301ff4d71d3a3d18cff6443d0e3c112cd9224",
+      "name": "WorstLLMPart6",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x7e5301ff4d71d3a3d18cff6443d0e3c112cd9224/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xc5fa81cc6ef0fa9c5af24f28f3b08b7096e2c53e",
+      "name": "WorstLLMPart9",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xc5fa81cc6ef0fa9c5af24f28f3b08b7096e2c53e/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x26d89c1f44f4d4746c8615802f492fa7cf84825c",
+      "name": "WorstLLMPart11",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x26d89c1f44f4d4746c8615802f492fa7cf84825c/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xfffff512e4f8770e437dbddaaaec1b44723236a4",
+      "name": "WorstLLMPart12",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xfffff512e4f8770e437dbddaaaec1b44723236a4/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x1529dcbaf697e6791a83e50f30051a4cc9d8373c",
+      "name": "WorstLLMPart13",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x1529dcbaf697e6791a83e50f30051a4cc9d8373c/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x3e96d8dbb3cfdff79a844dbdb1336ec432041afe",
+      "name": "WorstLLMPart20",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x3e96d8dbb3cfdff79a844dbdb1336ec432041afe/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x2047f092a38a3aeaf2846ed1d8b7b0a8da0f9a5a",
+      "name": "WorstLLMPart22",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x2047f092a38a3aeaf2846ed1d8b7b0a8da0f9a5a/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xb0996aeab5c93571b4c0292e618ead06ffe0c87b",
+      "name": "WorstLLMPart27",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xb0996aeab5c93571b4c0292e618ead06ffe0c87b/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x8cd068219b996a3e2c5ad7f903748ba997479e12",
+      "name": "WorstLLMPart29",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x8cd068219b996a3e2c5ad7f903748ba997479e12/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x7d24d237ecb1e21876ac957c8f7c1b8f9e4628a2",
+      "name": "WorstLLMPart32",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x7d24d237ecb1e21876ac957c8f7c1b8f9e4628a2/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x450a93b65e3bdee411028644570f0ca9a2e1a7e8",
+      "name": "WorstLLMPart31",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x450a93b65e3bdee411028644570f0ca9a2e1a7e8/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xd8cd83285ed97de0e5c0899b969a8b28b1be3589",
+      "name": "WorstLLMPart4",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xd8cd83285ed97de0e5c0899b969a8b28b1be3589/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x7e5301ff4d71d3a3d18cff6443d0e3c112cd9224",
+      "name": "WorstLLMPart5",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x7e5301ff4d71d3a3d18cff6443d0e3c112cd9224/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xd6d460181cbaf638d4b2a6fe4c72cc506599f04f",
+      "name": "WorstLLMPart6",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xd6d460181cbaf638d4b2a6fe4c72cc506599f04f/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x26d89c1f44f4d4746c8615802f492fa7cf84825c",
+      "name": "WorstLLMPart11",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x26d89c1f44f4d4746c8615802f492fa7cf84825c/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xfffff512e4f8770e437dbddaaaec1b44723236a4",
+      "name": "WorstLLMPart12",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xfffff512e4f8770e437dbddaaaec1b44723236a4/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x1529dcbaf697e6791a83e50f30051a4cc9d8373c",
+      "name": "WorstLLMPart13",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x1529dcbaf697e6791a83e50f30051a4cc9d8373c/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x580f880e4edf5e10be6497d1330fba94e3fde781",
+      "name": "WorstLLMPart15",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x580f880e4edf5e10be6497d1330fba94e3fde781/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x87091abbd0d5faa2987250287b28bfd076f5aff4",
+      "name": "WorstLLMPart16",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x87091abbd0d5faa2987250287b28bfd076f5aff4/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xbb001e2bc69708399a89fe7f433a6a5d817b3581",
+      "name": "WorstLLMPart21",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xbb001e2bc69708399a89fe7f433a6a5d817b3581/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x2047f092a38a3aeaf2846ed1d8b7b0a8da0f9a5a",
+      "name": "WorstLLMPart22",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x2047f092a38a3aeaf2846ed1d8b7b0a8da0f9a5a/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xe6d8d77d9b72ee2bb95b3ca993c881140ef71e6b",
+      "name": "WorstLLMPart25",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xe6d8d77d9b72ee2bb95b3ca993c881140ef71e6b/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x9a952f14e6aff5058f60c53702ba7edd027a0e20",
+      "name": "WorstLLMPart26",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x9a952f14e6aff5058f60c53702ba7edd027a0e20/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xb0996aeab5c93571b4c0292e618ead06ffe0c87b",
+      "name": "WorstLLMPart27",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xb0996aeab5c93571b4c0292e618ead06ffe0c87b/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0xaf1075cb9cb112c6ace0bf776d6354db9e49b160",
+      "name": "WorstLLMPart28",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0xaf1075cb9cb112c6ace0bf776d6354db9e49b160/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xcab13eddd13e701d4f93b910f79921842da9c9d8",
+      "name": "WorstLLMPart3",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xcab13eddd13e701d4f93b910f79921842da9c9d8/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x87091abbd0d5faa2987250287b28bfd076f5aff4",
+      "name": "WorstLLMPart16",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x87091abbd0d5faa2987250287b28bfd076f5aff4/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0xb3112da2c38065c670629d6489272a3e3d7e0677",
+      "name": "WorstLLMPart19",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xb3112da2c38065c670629d6489272a3e3d7e0677/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x72bb86018b1c63d19934f39b756dada44c80610b",
+      "name": "WorstLLMPart24",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x72bb86018b1c63d19934f39b756dada44c80610b/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 560048,
+      "address": "0x6333e0a2db02061453ffccc7c4a4e4b82a39f861",
+      "name": "WorstLLMPart31",
+      "url": "https://eth-hoodi.blockscout.com/api/v2/addresses/0x6333e0a2db02061453ffccc7c4a4e4b82a39f861/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    },
+    {
+      "chain_id": 1,
+      "address": "0x67cc0f91191ccbdf0435fc288578a1e8ce082152",
+      "name": "WorstLLMPart8",
+      "url": "https://eth.blockscout.com/api/v2/addresses/0x67cc0f91191ccbdf0435fc288578a1e8ce082152/counters",
+      "counters": {
+        "transactions_count": "0",
+        "token_transfers_count": "0",
+        "gas_usage_count": "0",
+        "validations_count": "0"
+      }
+    }
+  ],
+  "hoodi_engine": {
+    "address": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+    "chain_id": 560048,
+    "transactions_api": "https://eth-hoodi.blockscout.com/api/v2/addresses/0xea684992a60507cf5a150fd9f0e7e649bab9f96a/transactions?filter=to",
+    "transactions": [
+      {
+        "hash": "0xc831d4f96cebe8dcd7728f333a9d883b45dfe14cfdab6bf045f2f933b7e62c85",
+        "block": 3931091,
+        "timestamp": "2026-11-01T17:48:00.000000Z",
+        "to": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+        "created_contract": null,
+        "success": false,
+        "gas_used": 548980,
+        "rpc_receipt_matched_explorer": true
+      },
+      {
+        "hash": "0x9b2007c3adac981246db45221240bfd3e936770481d83d8ef3ab5e2ffb200ce3",
+        "block": 3931089,
+        "timestamp": "2026-11-01T17:47:36.000000Z",
+        "to": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+        "created_contract": null,
+        "success": true,
+        "gas_used": 16088645,
+        "rpc_receipt_matched_explorer": true
+      },
+      {
+        "hash": "0x55a76693cc492888d5d7ac55d19ac6a3f6403f174e00ff2f4a3fe80efd4d7d9d",
+        "block": 3931088,
+        "timestamp": "2026-11-01T17:47:24.000000Z",
+        "to": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+        "created_contract": null,
+        "success": true,
+        "gas_used": 11242123,
+        "rpc_receipt_matched_explorer": true
+      },
+      {
+        "hash": "0xefcaa3955f149bd274e3263fc1c8d31bdad88ae87ec0158e7f4f716d225d20ca",
+        "block": 3931087,
+        "timestamp": "2026-11-01T17:47:00.000000Z",
+        "to": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+        "created_contract": null,
+        "success": true,
+        "gas_used": 7898669,
+        "rpc_receipt_matched_explorer": true
+      },
+      {
+        "hash": "0x7a3f5b445e5c1417b91361c5cda77267d550c9190e3a1c1419df3de0a82caf2a",
+        "block": 3931086,
+        "timestamp": "2026-11-01T17:46:48.000000Z",
+        "to": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+        "created_contract": null,
+        "success": true,
+        "gas_used": 4511740,
+        "rpc_receipt_matched_explorer": true
+      },
+      {
+        "hash": "0xa04b7c2f67eebf9c00d02933da2623b0c41676d833fd74832f668af175118343",
+        "block": 3931085,
+        "timestamp": "2026-11-01T17:46:12.000000Z",
+        "to": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+        "created_contract": null,
+        "success": true,
+        "gas_used": 5944228,
+        "rpc_receipt_matched_explorer": true
+      },
+      {
+        "hash": "0x33b5c3748f2ba55f95e75714b087856c29f0cd9701750b94eeb50d282f611364",
+        "block": 3931084,
+        "timestamp": "2026-11-01T17:46:00.000000Z",
+        "to": null,
+        "created_contract": "0xea684992a60507cf5a150fd9f0e7e649bab9f96a",
+        "success": true,
+        "gas_used": 4074286,
+        "rpc_receipt_matched_explorer": true
+      }
+    ]
+  },
+  "hoodi_trace": {
+    "api_url": "https://eth-hoodi.blockscout.com/api/v2/transactions/0x9b2007c3adac981246db45221240bfd3e936770481d83d8ef3ab5e2ffb200ce3/internal-transactions",
+    "transaction_hash": "0x9b2007c3adac981246db45221240bfd3e936770481d83d8ef3ab5e2ffb200ce3",
+    "pages": 25,
+    "complete": false,
+    "successful_family_staticcalls": 1250,
+    "targets": [
+      {
+        "address": "0x03c4c2b31ad0a72e19aacbc3d55978542980fe31",
+        "name": "WorstLLMPart14",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x1529dcbaf697e6791a83e50f30051a4cc9d8373c",
+        "name": "WorstLLMPart13",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x2047f092a38a3aeaf2846ed1d8b7b0a8da0f9a5a",
+        "name": "WorstLLMPart22",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x26d89c1f44f4d4746c8615802f492fa7cf84825c",
+        "name": "WorstLLMPart11",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x3e96d8dbb3cfdff79a844dbdb1336ec432041afe",
+        "name": "WorstLLMPart20",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x580f880e4edf5e10be6497d1330fba94e3fde781",
+        "name": "WorstLLMPart15",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x58f1426a6d87bed0658c04bfda390aa0d5c76f1f",
+        "name": "WorstLLMPart17",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x67cc0f91191ccbdf0435fc288578a1e8ce082152",
+        "name": "WorstLLMPart8",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x72bb86018b1c63d19934f39b756dada44c80610b",
+        "name": "WorstLLMPart24",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x7e5301ff4d71d3a3d18cff6443d0e3c112cd9224",
+        "name": "WorstLLMPart6",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x87091abbd0d5faa2987250287b28bfd076f5aff4",
+        "name": "WorstLLMPart16",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x88cf25febc8c2e46e234e5a993996bc12f864f97",
+        "name": "WorstLLMPart23",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x8cd068219b996a3e2c5ad7f903748ba997479e12",
+        "name": "WorstLLMPart29",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x9a952f14e6aff5058f60c53702ba7edd027a0e20",
+        "name": "WorstLLMPart26",
+        "observed_calls": 48
+      },
+      {
+        "address": "0x9b545692722181d409ae24501298f1e832582e3f",
+        "name": "WorstLLMPart4",
+        "observed_calls": 49
+      },
+      {
+        "address": "0xa4856b62f4a4b8371809dffedb3ee3af2dc90f9a",
+        "name": "WorstLLMPart10",
+        "observed_calls": 48
+      },
+      {
+        "address": "0xaf1075cb9cb112c6ace0bf776d6354db9e49b160",
+        "name": "WorstLLMPart28",
+        "observed_calls": 48
+      },
+      {
+        "address": "0xb0996aeab5c93571b4c0292e618ead06ffe0c87b",
+        "name": "WorstLLMPart27",
+        "observed_calls": 48
+      },
+      {
+        "address": "0xb3112da2c38065c670629d6489272a3e3d7e0677",
+        "name": "WorstLLMPart19",
+        "observed_calls": 48
+      },
+      {
+        "address": "0xbb001e2bc69708399a89fe7f433a6a5d817b3581",
+        "name": "WorstLLMPart21",
+        "observed_calls": 48
+      },
+      {
+        "address": "0xc5fa81cc6ef0fa9c5af24f28f3b08b7096e2c53e",
+        "name": "WorstLLMPart9",
+        "observed_calls": 48
+      },
+      {
+        "address": "0xd2aa64cdb2d93d69ec562ac716542653a1d6744a",
+        "name": "WorstLLMPart7",
+        "observed_calls": 48
+      },
+      {
+        "address": "0xd8cd83285ed97de0e5c0899b969a8b28b1be3589",
+        "name": "WorstLLMPart5",
+        "observed_calls": 49
+      },
+      {
+        "address": "0xe6d8d77d9b72ee2bb95b3ca993c881140ef71e6b",
+        "name": "WorstLLMPart25",
+        "observed_calls": 48
+      },
+      {
+        "address": "0xec6e3280f22204c418f97cb196ee38dedb9361af",
+        "name": "WorstLLMPart18",
+        "observed_calls": 48
+      },
+      {
+        "address": "0xfffff512e4f8770e437dbddaaaec1b44723236a4",
+        "name": "WorstLLMPart12",
+        "observed_calls": 48
+      }
+    ]
+  },
+  "rpc_url": "https://ethereum-hoodi-rpc.publicnode.com",
+  "limits": [
+    "Only detected verified wrapper members are inventoried; this is not a complete project census.",
+    "Zero direct-transaction counters do not exclude internal calls, eth_call, or indexer gaps.",
+    "Trace sample is paginated and deliberately incomplete; counts are lower bounds."
+  ]
+}

@@ -86,7 +86,8 @@ are empty in the file listing. See [counts](results/summary.json),
 [compressed deployment listing](results/source-dominated-deployments.csv.gz).
 
 “Mostly” means **more than 50% of non-comment, non-whitespace source characters
-are data digits**. Systematic classification of all selected files remains open.
+are data digits**. Automated classification of all selected files is complete;
+semantic interpretation is being developed through family case studies.
 Earlier experimental bytecode-coverage counts measure a different
 property and are not used as the magnitude of source dominance.
 
@@ -109,6 +110,25 @@ None of the ten unselected examples showed a literal-runtime wrapper in the
 spot check. [Individual records](results/review.json) provide the evidence links
 and interpretations. This small sample does not establish population precision,
 recall, or malicious-use prevalence.
+
+## Families and actual use
+
+[Family case studies](families/README.md) group related wrappers before counting
+independent cases:
+
+- **[WorstLLM](families/worstllm.md):** 34 source hashes and 64 detected deployments
+  across mainnet and Hoodi. Its Hoodi engine has five successful calls and one
+  failed call; a successful transaction's sampled trace contains 1,250 successful
+  calls into 26 family components. Mainnet use is not established by this check.
+- **[PeerCashChunk](families/peercash-chunks.md):** 90 Base contracts whose runtime
+  payloads reconstruct a 2,204,809-byte HTML/JavaScript demo. All 90 payloads match
+  live code at a pinned block. This is on-chain data storage; real user activity
+  is not established.
+
+These two families account for 124 of the 163 automated wrapper flags. The top
+ten by source opacity are all WorstLLM parts, not ten independent applications.
+The next family, PeerCashChunk, illustrates why literal-runtime wrappers must be
+interpreted in context before calling them fake source verification.
 
 This is not a prevalence estimate: compilations and deployments have different
 denominators, one compilation can appear on multiple chains, and source dominance
@@ -189,10 +209,17 @@ for the separate bytecode-coverage experiment; they are not the source survey.
 
 ## Full source analysis on pellow
 
-The detached `fvc-full-analysis` systemd user service analyzes all 4,224 selected
-source hashes using the original export, then checks available representative
-live Sourcify sources. It runs entirely on pellow; the operator's workstation
-can disconnect. The server has user lingering enabled.
+The full analysis completed successfully on November 13, 2026 at 17:51 CET.
+All 4,224 selected sources were classified: 163 literal-runtime wrapper candidates,
+216 embedded-deployment data, 1,574 address data, 932 numeric-constant data, and
+1,339 unresolved or unclear-purpose data. Live checks matched 4,174 source hashes;
+47 lacked verified-deployment links and three lookups failed. See the
+[full summary](results/full-analysis/summary.json) and
+[per-source records](results/full-analysis/sources.csv).
+
+The detached `fvc-full-analysis` server job uses the original export and checks
+available representative live Sourcify sources. It runs entirely on pellow;
+the operator's workstation can disconnect. The server has user lingering enabled.
 
 ```sh
 .venv/bin/python full_analysis.py data source-out-v2 full-analysis-out --verify-live

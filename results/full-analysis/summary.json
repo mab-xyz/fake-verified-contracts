@@ -1,0 +1,18 @@
+{
+  "selected_sources": 4224,
+  "categories": {
+    "literal-data-unresolved-purpose": 1236,
+    "address-data": 1574,
+    "numeric-constant-data": 932,
+    "unresolved": 103,
+    "literal-runtime-wrapper": 163,
+    "embedded-deployment-data": 216
+  },
+  "live_status": {
+    "hash-matched": 4174,
+    "no-verified-deployment-link": 47,
+    "lookup-failed": 3
+  },
+  "completed_at": "2026-11-13T16:51:37.752386+00:00",
+  "limitation": "Automated source-only signals, not confirmed fake-verification counts or semantic audits"
+}
